@@ -1,0 +1,433 @@
+SKU_ID,Region,Date,Break_Type,Detail,Action
+BSS-001,Asia Pacific,2022-09,customer_switch,Helios Auto Parts -> Crestline Manufacturing; level x0.95,Use post-switch level only
+BSS-008,India,2023-06,level_shift,Median level x2.22 (t=11),Train on post-break level
+BSS-008,India,2024-04,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+BSS-011,Europe,2022-04,level_shift,Median level x0.71 (t=9),Train on post-break level
+BSS-014,Europe,2023-01,level_shift,Median level x0.33 (t=21),Train on post-break level
+BSS-014,Europe,2023-03,cycle_change,Order frequency 58% -> 100% of months,Use recent cycle for order-month phase
+BSS-017,Europe,2021-10,level_shift,Median level x0.59 (t=10),Train on post-break level
+BSS-019,India,2024-03,cycle_change,Order frequency 33% -> 100% of months,Use recent cycle for order-month phase
+BSS-020,Asia Pacific,2023-10,level_shift,Median level x0.57 (t=11),Train on post-break level
+BSS-024,Asia Pacific,2024-04,customer_switch,Solaris Automotive -> Meridian Assembly; level x2.05,Use post-switch level only
+BSS-034,North America,2026-04,cycle_change,Order frequency 96% -> 54% of months,Use recent cycle for order-month phase
+BSS-035,Asia Pacific,2022-03,level_shift,Median level x0.54 (t=8),Train on post-break level
+BSS-036,Latin America,2021-10,level_shift,Median level x0.56 (t=8),Train on post-break level
+BSS-038,North America,2020-07,level_shift,Median level x1.77 (t=10),Train on post-break level
+BSS-048,Asia Pacific,2021-10,level_shift,Median level x0.69 (t=9),Train on post-break level
+BSS-050,North America,2022-05,level_shift,Median level x0.42 (t=12),Train on post-break level
+BSS-050,North America,2023-01,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+BSS-054,India,2023-05,level_shift,Median level x1.93 (t=11),Train on post-break level
+BSS-068,Asia Pacific,2022-12,level_shift,Median level x3.68 (t=13),Train on post-break level
+BSS-068,India,2023-03,level_shift,Median level x4.55 (t=15),Train on post-break level
+BSS-068,Latin America,2023-11,level_shift,Median level x3.01 (t=10),Train on post-break level
+BSS-068,North America,2023-03,level_shift,Median level x4.17 (t=13),Train on post-break level
+BSS-069,Asia Pacific,2024-03,cycle_change,Order frequency 42% -> 100% of months,Use recent cycle for order-month phase
+BSS-069,India,2023-04,level_shift,Median level x3.03 (t=19),Train on post-break level
+BSS-069,Latin America,2023-03,level_shift,Median level x2.41 (t=11),Train on post-break level
+BSS-070,Europe,2023-04,level_shift,Median level x3.40 (t=16),Train on post-break level
+BSS-070,Latin America,2023-03,level_shift,Median level x3.01 (t=15),Train on post-break level
+BSS-070,North America,2023-02,level_shift,Median level x2.87 (t=18),Train on post-break level
+BSS-073,North America,2023-01,level_shift,Median level x2.05 (t=10),Train on post-break level
+BSS-073,North America,2024-03,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+BSS-075,Asia Pacific,2021-09,level_shift,Median level x0.56 (t=8),Train on post-break level
+BSS-075,Middle East & Africa,2023-08,level_shift,Median level x2.96 (t=10),Train on post-break level
+BSS-075,North America,2021-09,level_shift,Median level x0.65 (t=9),Train on post-break level
+BSS-081,Latin America,2024-05,level_shift,Median level x0.71 (t=8),Train on post-break level
+BSS-081,North America,2025-01,customer_switch,Nexon Motor Group -> Apex Tier One; level x0.60,Use post-switch level only
+BSS-082,Asia Pacific,2022-07,level_shift,Median level x3.50 (t=22),Train on post-break level
+BSS-082,Asia Pacific,2023-02,cycle_change,Order frequency 100% -> 33% of months,Use recent cycle for order-month phase
+BSS-082,India,2026-04,cycle_change,Order frequency 100% -> 58% of months,Use recent cycle for order-month phase
+CSS-006,Europe,2021-07,level_shift,Median level x0.66 (t=9),Train on post-break level
+CSS-008,Asia Pacific,2023-05,level_shift,Median level x2.36 (t=15),Train on post-break level
+CSS-008,Europe,2023-03,level_shift,Median level x4.26 (t=19),Train on post-break level
+CSS-008,India,2023-05,level_shift,Median level x3.61 (t=14),Train on post-break level
+CSS-008,Middle East & Africa,2023-09,level_shift,Median level x3.78 (t=9),Train on post-break level
+CSS-008,North America,2022-07,level_shift,Median level x3.33 (t=14),Train on post-break level
+CSS-011,Latin America,2023-05,level_shift,Median level x3.45 (t=14),Train on post-break level
+CSS-012,Europe,2023-09,level_shift,Median level x2.62 (t=10),Train on post-break level
+CSS-012,Latin America,2024-02,level_shift,Median level x2.78 (t=11),Train on post-break level
+CSS-012,Middle East & Africa,2023-10,level_shift,Median level x3.32 (t=11),Train on post-break level
+CSS-012,North America,2024-04,level_shift,Median level x2.72 (t=9),Train on post-break level
+CSS-013,Europe,2023-08,level_shift,Median level x2.43 (t=13),Train on post-break level
+CSS-013,India,2023-03,level_shift,Median level x2.58 (t=11),Train on post-break level
+CSS-013,Latin America,2024-04,level_shift,Median level x2.47 (t=9),Train on post-break level
+CSS-013,North America,2023-04,level_shift,Median level x2.73 (t=18),Train on post-break level
+CSS-014,Europe,2023-06,level_shift,Median level x2.59 (t=10),Train on post-break level
+CSS-014,Latin America,2023-10,level_shift,Median level x2.07 (t=11),Train on post-break level
+CSS-014,North America,2023-06,level_shift,Median level x2.81 (t=11),Train on post-break level
+CSS-020,North America,2022-05,level_shift,Median level x1.94 (t=9),Train on post-break level
+CSS-020,North America,2023-01,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+CSS-021,Latin America,2021-07,level_shift,Median level x0.54 (t=8),Train on post-break level
+CSS-023,North America,2021-12,level_shift,Median level x0.65 (t=9),Train on post-break level
+CSS-025,India,2022-02,level_shift,Median level x0.61 (t=8),Train on post-break level
+CSS-026,India,2022-08,level_shift,Median level x1.39 (t=11),Train on post-break level
+CSS-028,Europe,2021-07,level_shift,Median level x0.60 (t=9),Train on post-break level
+CSS-035,Latin America,2022-04,level_shift,Median level x0.62 (t=9),Train on post-break level
+CSS-043,Asia Pacific,2021-01,level_shift,Median level x1.77 (t=8),Train on post-break level
+CSS-043,Europe,2023-04,level_shift,Median level x1.61 (t=8),Train on post-break level
+CSS-044,Asia Pacific,2022-03,level_shift,Median level x0.47 (t=17),Train on post-break level
+CSS-044,India,2022-03,level_shift,Median level x0.39 (t=15),Train on post-break level
+CSS-044,Latin America,2021-11,level_shift,Median level x0.36 (t=9),Train on post-break level
+CSS-044,North America,2021-11,level_shift,Median level x0.43 (t=13),Train on post-break level
+CSS-045,India,2025-11,lost_account,No orders since 2025-10,Forecast zero; flag to sales/account team
+CSS-045,India,2026-03,cycle_change,Order frequency 96% -> 46% of months,Use recent cycle for order-month phase
+CSS-045,North America,2021-12,level_shift,Median level x0.57 (t=11),Train on post-break level
+CSS-046,Asia Pacific,2021-09,level_shift,Median level x0.55 (t=11),Train on post-break level
+CSS-046,Europe,2022-01,level_shift,Median level x0.57 (t=12),Train on post-break level
+CSS-046,India,2021-10,level_shift,Median level x0.56 (t=12),Train on post-break level
+CSS-046,North America,2023-03,level_shift,Median level x0.58 (t=12),Train on post-break level
+CSS-047,North America,2021-10,level_shift,Median level x0.53 (t=9),Train on post-break level
+CSS-048,India,2022-01,level_shift,Median level x0.56 (t=11),Train on post-break level
+CSS-048,Latin America,2024-03,level_shift,Median level x0.65 (t=9),Train on post-break level
+CSS-049,North America,2021-06,level_shift,Median level x0.53 (t=12),Train on post-break level
+CSS-052,North America,2023-05,level_shift,Median level x1.43 (t=10),Train on post-break level
+CSS-059,Asia Pacific,2023-05,level_shift,Median level x0.48 (t=14),Train on post-break level
+CSS-059,Asia Pacific,2024-05,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+CSS-060,Latin America,2023-02,level_shift,Median level x0.32 (t=15),Train on post-break level
+CSS-060,Latin America,2023-04,cycle_change,Order frequency 50% -> 100% of months,Use recent cycle for order-month phase
+CSS-062,Asia Pacific,2025-10,lost_account,No orders since 2025-09,Forecast zero; flag to sales/account team
+CSS-062,Asia Pacific,2026-03,cycle_change,Order frequency 100% -> 46% of months,Use recent cycle for order-month phase
+CSS-066,Latin America,2024-12,customer_switch,Helios Auto Parts -> Apex Tier One; level x1.70,Use post-switch level only
+CSS-069,Asia Pacific,2023-08,level_shift,Median level x2.59 (t=9),Train on post-break level
+CSS-069,Latin America,2023-11,level_shift,Median level x2.04 (t=8),Train on post-break level
+CSS-069,North America,2023-09,level_shift,Median level x2.60 (t=10),Train on post-break level
+CSS-070,Asia Pacific,2022-11,level_shift,Median level x3.13 (t=12),Train on post-break level
+CSS-070,Europe,2023-02,level_shift,Median level x3.57 (t=19),Train on post-break level
+CSS-070,India,2022-12,level_shift,Median level x3.95 (t=17),Train on post-break level
+CSS-070,North America,2023-03,level_shift,Median level x2.89 (t=13),Train on post-break level
+CSS-071,Asia Pacific,2023-06,level_shift,Median level x2.44 (t=15),Train on post-break level
+CSS-071,Europe,2023-05,level_shift,Median level x2.70 (t=13),Train on post-break level
+CSS-071,India,2023-06,level_shift,Median level x2.92 (t=12),Train on post-break level
+CSS-071,North America,2023-10,level_shift,Median level x2.76 (t=10),Train on post-break level
+CSS-072,Asia Pacific,2022-09,level_shift,Median level x2.35 (t=9),Train on post-break level
+CSS-072,Europe,2023-03,level_shift,Median level x3.43 (t=12),Train on post-break level
+CSS-072,India,2024-01,level_shift,Median level x2.55 (t=14),Train on post-break level
+CSS-075,Asia Pacific,2023-02,level_shift,Median level x1.41 (t=8),Train on post-break level
+CSS-076,North America,2021-09,level_shift,Median level x0.51 (t=11),Train on post-break level
+CSS-079,Latin America,2021-07,level_shift,Median level x0.55 (t=9),Train on post-break level
+CSS-079,North America,2021-09,level_shift,Median level x0.41 (t=14),Train on post-break level
+CSS-081,Middle East & Africa,2023-07,level_shift,Median level x2.05 (t=8),Train on post-break level
+CSS-085,Europe,2026-04,cycle_change,Order frequency 100% -> 54% of months,Use recent cycle for order-month phase
+CSS-085,India,2022-07,customer_switch,Crestline Manufacturing -> Helios Auto Parts; level x0.87,Use post-switch level only
+ELA-001,Asia Pacific,2022-10,level_shift,Median level x0.52 (t=12),Train on post-break level
+ELA-001,India,2022-11,level_shift,Median level x0.57 (t=8),Train on post-break level
+ELA-001,Latin America,2021-08,level_shift,Median level x0.54 (t=10),Train on post-break level
+ELA-004,North America,2021-05,level_shift,Median level x1.46 (t=8),Train on post-break level
+ELA-005,Europe,2023-08,level_shift,Median level x2.78 (t=11),Train on post-break level
+ELA-006,North America,2022-11,level_shift,Median level x0.63 (t=11),Train on post-break level
+ELA-007,Asia Pacific,2022-05,level_shift,Median level x3.77 (t=11),Train on post-break level
+ELA-007,Europe,2022-07,level_shift,Median level x4.05 (t=15),Train on post-break level
+ELA-007,India,2023-06,level_shift,Median level x2.67 (t=13),Train on post-break level
+ELA-007,North America,2023-03,level_shift,Median level x2.96 (t=15),Train on post-break level
+ELA-009,Europe,2022-03,level_shift,Median level x0.54 (t=12),Train on post-break level
+ELA-013,Asia Pacific,2023-05,level_shift,Median level x2.36 (t=11),Train on post-break level
+ELA-013,Europe,2023-10,level_shift,Median level x2.39 (t=13),Train on post-break level
+ELA-013,India,2024-06,level_shift,Median level x2.15 (t=8),Train on post-break level
+ELA-013,Latin America,2022-06,level_shift,Median level x2.40 (t=8),Train on post-break level
+ELA-013,North America,2023-09,level_shift,Median level x2.50 (t=17),Train on post-break level
+ELA-014,Asia Pacific,2022-06,level_shift,Median level x0.40 (t=9),Train on post-break level
+ELA-023,Europe,2024-11,customer_switch,Apex Tier One -> Quantum Drive Systems; level x1.15,Use post-switch level only
+ELA-024,Europe,2023-08,level_shift,Median level x0.60 (t=9),Train on post-break level
+ELA-024,Latin America,2023-09,level_shift,Median level x0.56 (t=11),Train on post-break level
+ELA-026,Europe,2023-07,level_shift,Median level x2.27 (t=10),Train on post-break level
+ELA-026,India,2023-10,level_shift,Median level x2.68 (t=11),Train on post-break level
+ELA-026,Latin America,2022-10,level_shift,Median level x2.61 (t=9),Train on post-break level
+ELA-026,North America,2023-08,level_shift,Median level x3.36 (t=17),Train on post-break level
+ELA-027,India,2023-06,cycle_change,Order frequency 62% -> 33% of months,Use recent cycle for order-month phase
+ELA-027,Middle East & Africa,2023-09,level_shift,Median level x2.59 (t=8),Train on post-break level
+ELA-035,Europe,2024-01,level_shift,Median level x0.44 (t=10),Train on post-break level
+ELA-035,Europe,2024-08,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+ELA-040,North America,2025-08,lost_account,No orders since 2025-07,Forecast zero; flag to sales/account team
+ELA-040,North America,2026-02,cycle_change,Order frequency 100% -> 38% of months,Use recent cycle for order-month phase
+ELA-044,Europe,2022-07,level_shift,Median level x0.38 (t=19),Train on post-break level
+ELA-045,Asia Pacific,2023-05,level_shift,Median level x0.59 (t=10),Train on post-break level
+ELA-047,India,2022-08,level_shift,Median level x0.56 (t=10),Train on post-break level
+ELA-049,Asia Pacific,2023-07,level_shift,Median level x0.57 (t=10),Train on post-break level
+ELA-053,India,2023-10,level_shift,Median level x0.42 (t=8),Train on post-break level
+ELA-053,India,2024-07,cycle_change,Order frequency 58% -> 100% of months,Use recent cycle for order-month phase
+ELA-055,Latin America,2026-04,cycle_change,Order frequency 100% -> 58% of months,Use recent cycle for order-month phase
+ELA-058,Europe,2022-12,level_shift,Median level x0.42 (t=15),Train on post-break level
+ELA-058,Europe,2023-07,cycle_change,Order frequency 58% -> 100% of months,Use recent cycle for order-month phase
+ELA-062,North America,2019-12,cycle_change,Order frequency 62% -> 33% of months,Use recent cycle for order-month phase
+ELA-063,India,2024-06,customer_switch,Quantum Drive Systems -> Apex Tier One; level x1.37,Use post-switch level only
+ELA-066,Asia Pacific,2022-08,level_shift,Median level x2.56 (t=10),Train on post-break level
+ELA-066,Europe,2022-10,level_shift,Median level x2.22 (t=10),Train on post-break level
+ELA-066,Middle East & Africa,2023-11,level_shift,Median level x2.44 (t=10),Train on post-break level
+ELA-066,North America,2024-07,level_shift,Median level x1.89 (t=8),Train on post-break level
+ELA-067,Asia Pacific,2022-12,level_shift,Median level x2.17 (t=9),Train on post-break level
+ELA-067,Europe,2023-08,level_shift,Median level x2.36 (t=9),Train on post-break level
+ELA-068,Asia Pacific,2023-08,cycle_change,Order frequency 96% -> 50% of months,Use recent cycle for order-month phase
+ELA-069,Asia Pacific,2022-11,level_shift,Median level x3.12 (t=13),Train on post-break level
+ELA-069,Europe,2023-05,level_shift,Median level x2.22 (t=14),Train on post-break level
+ELA-069,India,2022-05,level_shift,Median level x3.24 (t=11),Train on post-break level
+ELA-069,North America,2023-07,level_shift,Median level x2.56 (t=13),Train on post-break level
+ELA-071,Europe,2024-01,level_shift,Median level x2.55 (t=11),Train on post-break level
+ELA-071,India,2023-09,level_shift,Median level x2.42 (t=10),Train on post-break level
+ELA-071,Latin America,2023-08,level_shift,Median level x2.73 (t=8),Train on post-break level
+ELA-071,Middle East & Africa,2024-07,level_shift,Median level x2.87 (t=9),Train on post-break level
+ELA-071,North America,2024-02,level_shift,Median level x2.56 (t=8),Train on post-break level
+ELA-072,Asia Pacific,2023-12,level_shift,Median level x2.45 (t=11),Train on post-break level
+ELA-072,India,2023-10,level_shift,Median level x2.47 (t=12),Train on post-break level
+ELA-075,Europe,2023-01,cycle_change,Order frequency 79% -> 33% of months,Use recent cycle for order-month phase
+ELA-076,India,2022-02,level_shift,Median level x0.52 (t=11),Train on post-break level
+ELA-076,North America,2023-01,level_shift,Median level x0.61 (t=10),Train on post-break level
+ELA-078,Europe,2021-12,level_shift,Median level x0.65 (t=10),Train on post-break level
+ELA-078,Latin America,2022-06,level_shift,Median level x0.21 (t=17),Train on post-break level
+ELA-078,Latin America,2022-11,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+ELA-084,India,2025-11,lost_account,No orders since 2025-10,Forecast zero; flag to sales/account team
+ELA-084,India,2026-03,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+ELA-086,Europe,2021-04,level_shift,Median level x1.47 (t=8),Train on post-break level
+ELA-086,Latin America,2023-04,cycle_change,Order frequency 58% -> 100% of months,Use recent cycle for order-month phase
+ELA-087,North America,2021-11,level_shift,Median level x1.55 (t=11),Train on post-break level
+HYD-001,Asia Pacific,2024-05,customer_switch,Meridian Assembly -> Orion Driveline; level x2.08,Use post-switch level only
+HYD-009,Europe,2024-05,customer_switch,Nexon Motor Group -> Apex Tier One; level x0.59,Use post-switch level only
+HYD-013,North America,2022-10,customer_switch,Nexon Motor Group -> Crestline Manufacturing; level x0.46,Use post-switch level only
+HYD-016,Latin America,2023-07,level_shift,Median level x3.90 (t=12),Train on post-break level
+HYD-016,Latin America,2023-10,cycle_change,Order frequency 100% -> 33% of months,Use recent cycle for order-month phase
+HYD-020,India,2023-01,level_shift,Median level x0.40 (t=11),Train on post-break level
+HYD-020,Latin America,2022-07,level_shift,Median level x0.45 (t=8),Train on post-break level
+HYD-024,Latin America,2022-03,level_shift,Median level x0.35 (t=13),Train on post-break level
+HYD-024,Latin America,2022-10,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+HYD-025,India,2019-12,cycle_change,Order frequency 62% -> 33% of months,Use recent cycle for order-month phase
+HYD-037,Europe,2023-04,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+HYD-038,North America,2022-09,level_shift,Median level x0.68 (t=8),Train on post-break level
+HYD-041,Latin America,2021-07,level_shift,Median level x1.71 (t=9),Train on post-break level
+HYD-053,Europe,2023-01,level_shift,Median level x0.55 (t=12),Train on post-break level
+HYD-055,Asia Pacific,2022-09,customer_switch,Orion Driveline -> Helios Auto Parts; level x1.62,Use post-switch level only
+HYD-059,India,2024-10,customer_switch,Crestline Manufacturing -> Vantara Auto; level x2.40,Use post-switch level only
+HYD-061,Europe,2025-11,lost_account,No orders since 2025-10,Forecast zero; flag to sales/account team
+HYD-061,Europe,2026-03,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+HYD-071,Asia Pacific,2023-11,level_shift,Median level x1.55 (t=9),Train on post-break level
+HYD-076,North America,2022-10,level_shift,Median level x0.63 (t=10),Train on post-break level
+HYD-080,India,2023-01,level_shift,Median level x0.51 (t=9),Train on post-break level
+HYD-081,North America,2025-04,lost_account,No orders since 2025-03,Forecast zero; flag to sales/account team
+HYD-081,North America,2025-12,cycle_change,Order frequency 100% -> 21% of months,Use recent cycle for order-month phase
+HYD-087,Latin America,2022-08,level_shift,Median level x0.70 (t=9),Train on post-break level
+PMP-002,Asia Pacific,2022-10,level_shift,Median level x0.51 (t=10),Train on post-break level
+PMP-002,Europe,2023-03,level_shift,Median level x0.64 (t=9),Train on post-break level
+PMP-002,Latin America,2024-11,level_shift,Median level x0.43 (t=9),Train on post-break level
+PMP-003,Asia Pacific,2023-04,level_shift,Median level x0.66 (t=9),Train on post-break level
+PMP-003,Europe,2022-11,level_shift,Median level x0.68 (t=9),Train on post-break level
+PMP-003,India,2021-07,level_shift,Median level x0.53 (t=9),Train on post-break level
+PMP-003,Latin America,2023-02,level_shift,Median level x0.59 (t=12),Train on post-break level
+PMP-003,North America,2023-09,level_shift,Median level x0.63 (t=9),Train on post-break level
+PMP-006,Asia Pacific,2023-10,level_shift,Median level x2.06 (t=12),Train on post-break level
+PMP-007,India,2022-06,level_shift,Median level x1.66 (t=11),Train on post-break level
+PMP-009,Asia Pacific,2024-01,level_shift,Median level x0.26 (t=21),Train on post-break level
+PMP-009,Asia Pacific,2024-08,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+PMP-009,North America,2023-01,level_shift,Median level x0.62 (t=11),Train on post-break level
+PMP-010,Europe,2022-11,level_shift,Median level x0.56 (t=13),Train on post-break level
+PMP-010,Latin America,2025-03,level_shift,Median level x0.61 (t=9),Train on post-break level
+PMP-010,North America,2022-04,level_shift,Median level x0.52 (t=13),Train on post-break level
+PMP-011,Asia Pacific,2022-04,level_shift,Median level x0.59 (t=8),Train on post-break level
+PMP-011,Europe,2023-04,level_shift,Median level x0.52 (t=15),Train on post-break level
+PMP-011,India,2021-08,level_shift,Median level x0.58 (t=8),Train on post-break level
+PMP-011,Latin America,2022-04,level_shift,Median level x0.45 (t=11),Train on post-break level
+PMP-011,North America,2022-06,level_shift,Median level x0.48 (t=13),Train on post-break level
+PMP-014,Asia Pacific,2024-02,level_shift,Median level x3.01 (t=14),Train on post-break level
+PMP-014,India,2024-02,level_shift,Median level x2.13 (t=8),Train on post-break level
+PMP-014,North America,2023-12,level_shift,Median level x2.06 (t=9),Train on post-break level
+PMP-015,Europe,2025-04,customer_switch,Crestline Manufacturing -> Apex Tier One; level x0.69,Use post-switch level only
+PMP-021,Asia Pacific,2023-02,level_shift,Median level x0.54 (t=8),Train on post-break level
+PMP-021,India,2021-08,level_shift,Median level x0.53 (t=11),Train on post-break level
+PMP-022,Asia Pacific,2023-01,level_shift,Median level x0.64 (t=9),Train on post-break level
+PMP-022,India,2026-04,cycle_change,Order frequency 96% -> 54% of months,Use recent cycle for order-month phase
+PMP-022,North America,2023-01,level_shift,Median level x0.49 (t=13),Train on post-break level
+PMP-023,Europe,2022-05,level_shift,Median level x0.59 (t=10),Train on post-break level
+PMP-023,North America,2022-04,level_shift,Median level x0.53 (t=14),Train on post-break level
+PMP-027,North America,2023-12,level_shift,Median level x1.64 (t=9),Train on post-break level
+PMP-032,Europe,2023-09,customer_switch,Solaris Automotive -> Quantum Drive Systems; level x1.50,Use post-switch level only
+PMP-032,North America,2023-02,level_shift,Median level x1.56 (t=9),Train on post-break level
+PMP-038,Asia Pacific,2022-08,level_shift,Median level x2.64 (t=10),Train on post-break level
+PMP-038,India,2023-09,level_shift,Median level x3.00 (t=12),Train on post-break level
+PMP-039,Latin America,2024-02,level_shift,Median level x2.79 (t=13),Train on post-break level
+PMP-040,Asia Pacific,2022-02,level_shift,Median level x0.54 (t=10),Train on post-break level
+PMP-040,Europe,2023-05,level_shift,Median level x0.60 (t=9),Train on post-break level
+PMP-040,India,2022-09,level_shift,Median level x0.20 (t=21),Train on post-break level
+PMP-040,India,2023-04,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+PMP-041,Latin America,2023-12,level_shift,Median level x0.59 (t=8),Train on post-break level
+PMP-041,North America,2022-09,level_shift,Median level x0.58 (t=11),Train on post-break level
+PMP-042,Asia Pacific,2023-11,level_shift,Median level x0.57 (t=9),Train on post-break level
+PMP-042,Europe,2021-11,level_shift,Median level x0.69 (t=9),Train on post-break level
+PMP-042,Latin America,2021-08,level_shift,Median level x0.56 (t=8),Train on post-break level
+PMP-044,Europe,2022-07,level_shift,Median level x0.60 (t=11),Train on post-break level
+PMP-046,Europe,2023-07,level_shift,Median level x0.50 (t=12),Train on post-break level
+PMP-046,North America,2022-12,level_shift,Median level x0.62 (t=11),Train on post-break level
+PMP-047,North America,2023-01,customer_switch,Vantara Auto -> Solaris Automotive; level x0.63,Use post-switch level only
+PMP-048,Asia Pacific,2022-08,level_shift,Median level x0.59 (t=11),Train on post-break level
+PMP-048,Europe,2022-10,level_shift,Median level x0.66 (t=10),Train on post-break level
+PMP-048,North America,2022-09,level_shift,Median level x0.63 (t=12),Train on post-break level
+PMP-049,Asia Pacific,2023-03,level_shift,Median level x0.55 (t=11),Train on post-break level
+PMP-049,India,2023-01,level_shift,Median level x0.60 (t=9),Train on post-break level
+PMP-049,Latin America,2022-07,level_shift,Median level x0.52 (t=15),Train on post-break level
+PMP-050,Asia Pacific,2021-09,level_shift,Median level x0.58 (t=11),Train on post-break level
+PMP-050,North America,2022-06,level_shift,Median level x0.46 (t=13),Train on post-break level
+PMP-060,Latin America,2021-05,level_shift,Median level x0.63 (t=8),Train on post-break level
+PMP-063,India,2022-02,level_shift,Median level x1.84 (t=9),Train on post-break level
+PMP-069,Asia Pacific,2022-07,level_shift,Median level x3.78 (t=14),Train on post-break level
+PMP-069,Europe,2022-10,level_shift,Median level x2.96 (t=15),Train on post-break level
+PMP-069,India,2024-03,level_shift,Median level x4.11 (t=12),Train on post-break level
+PMP-069,Latin America,2023-01,level_shift,Median level x2.82 (t=12),Train on post-break level
+PMP-071,Europe,2023-06,level_shift,Median level x2.80 (t=11),Train on post-break level
+PMP-071,Latin America,2023-09,level_shift,Median level x2.49 (t=10),Train on post-break level
+PMP-071,North America,2024-01,level_shift,Median level x2.00 (t=9),Train on post-break level
+PMP-074,India,2022-11,level_shift,Median level x0.39 (t=18),Train on post-break level
+PMP-074,India,2024-02,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+PMP-074,Latin America,2023-12,customer_switch,Orion Driveline -> Apex Tier One; level x1.28,Use post-switch level only
+PMP-076,India,2025-11,lost_account,No orders since 2025-10,Forecast zero; flag to sales/account team
+PMP-076,India,2026-03,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+PMP-083,Latin America,2023-03,level_shift,Median level x0.43 (t=13),Train on post-break level
+PMP-083,Latin America,2024-06,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+PTC-001,India,2024-01,level_shift,Median level x0.53 (t=8),Train on post-break level
+PTC-002,North America,2025-06,lost_account,No orders since 2025-05,Forecast zero; flag to sales/account team
+PTC-002,North America,2025-11,cycle_change,Order frequency 67% -> 17% of months,Use recent cycle for order-month phase
+PTC-003,Europe,2025-11,lost_account,No orders since 2025-10,Forecast zero; flag to sales/account team
+PTC-003,Europe,2026-03,cycle_change,Order frequency 96% -> 46% of months,Use recent cycle for order-month phase
+PTC-005,Asia Pacific,2023-05,level_shift,Median level x0.57 (t=8),Train on post-break level
+PTC-005,Europe,2022-11,level_shift,Median level x0.59 (t=10),Train on post-break level
+PTC-007,Asia Pacific,2023-03,level_shift,Median level x0.63 (t=9),Train on post-break level
+PTC-007,Latin America,2023-02,level_shift,Median level x0.54 (t=9),Train on post-break level
+PTC-007,North America,2021-07,level_shift,Median level x1.67 (t=9),Train on post-break level
+PTC-007,North America,2023-03,cycle_change,Order frequency 100% -> 50% of months,Use recent cycle for order-month phase
+PTC-009,Europe,2021-10,level_shift,Median level x0.67 (t=9),Train on post-break level
+PTC-009,India,2023-04,level_shift,Median level x0.55 (t=9),Train on post-break level
+PTC-009,North America,2021-09,level_shift,Median level x0.59 (t=9),Train on post-break level
+PTC-010,Europe,2022-03,level_shift,Median level x1.84 (t=12),Train on post-break level
+PTC-013,India,2023-04,level_shift,Median level x0.45 (t=11),Train on post-break level
+PTC-013,Latin America,2022-02,level_shift,Median level x0.47 (t=9),Train on post-break level
+PTC-014,Europe,2021-04,level_shift,Median level x1.66 (t=9),Train on post-break level
+PTC-015,Europe,2023-07,level_shift,Median level x0.38 (t=10),Train on post-break level
+PTC-015,North America,2022-07,level_shift,Median level x0.66 (t=8),Train on post-break level
+PTC-021,Asia Pacific,2021-11,level_shift,Median level x0.67 (t=9),Train on post-break level
+PTC-021,Europe,2023-04,level_shift,Median level x0.60 (t=11),Train on post-break level
+PTC-021,Latin America,2023-07,level_shift,Median level x0.62 (t=10),Train on post-break level
+PTC-022,Asia Pacific,2022-07,level_shift,Median level x1.56 (t=10),Train on post-break level
+PTC-022,Latin America,2022-06,level_shift,Median level x1.67 (t=9),Train on post-break level
+PTC-023,Europe,2024-04,level_shift,Median level x0.64 (t=10),Train on post-break level
+PTC-027,Asia Pacific,2022-09,level_shift,Median level x3.44 (t=15),Train on post-break level
+PTC-027,Middle East & Africa,2023-08,level_shift,Median level x4.12 (t=8),Train on post-break level
+PTC-032,Latin America,2021-10,level_shift,Median level x0.59 (t=9),Train on post-break level
+PTC-034,India,2024-05,customer_switch,Nexon Motor Group -> Meridian Assembly; level x0.69,Use post-switch level only
+PTC-038,North America,2025-11,lost_account,No orders since 2025-10,Forecast zero; flag to sales/account team
+PTC-038,North America,2026-03,cycle_change,Order frequency 79% -> 33% of months,Use recent cycle for order-month phase
+PTC-041,Asia Pacific,2023-01,level_shift,Median level x0.65 (t=8),Train on post-break level
+PTC-041,North America,2022-03,level_shift,Median level x0.45 (t=10),Train on post-break level
+PTC-045,Latin America,2023-10,level_shift,Median level x0.60 (t=8),Train on post-break level
+PTC-045,North America,2022-08,level_shift,Median level x0.58 (t=9),Train on post-break level
+PTC-050,Europe,2025-05,customer_switch,Helios Auto Parts -> Quantum Drive Systems; level x0.62,Use post-switch level only
+PTC-055,Asia Pacific,2023-10,level_shift,Median level x1.99 (t=10),Train on post-break level
+PTC-058,Latin America,2022-02,level_shift,Median level x0.34 (t=19),Train on post-break level
+PTC-058,Latin America,2022-11,cycle_change,Order frequency 54% -> 100% of months,Use recent cycle for order-month phase
+PTC-059,North America,2021-04,level_shift,Median level x1.71 (t=10),Train on post-break level
+PTC-064,Asia Pacific,2022-05,level_shift,Median level x0.50 (t=10),Train on post-break level
+PTC-064,Latin America,2022-10,level_shift,Median level x0.48 (t=13),Train on post-break level
+PTC-065,North America,2023-11,level_shift,Median level x0.59 (t=11),Train on post-break level
+PTC-067,Europe,2024-04,level_shift,Median level x0.57 (t=9),Train on post-break level
+PTC-067,North America,2021-11,level_shift,Median level x0.71 (t=8),Train on post-break level
+PTC-068,Asia Pacific,2023-01,level_shift,Median level x0.54 (t=9),Train on post-break level
+PTC-071,Asia Pacific,2023-10,level_shift,Median level x2.59 (t=10),Train on post-break level
+PTC-071,Europe,2023-02,level_shift,Median level x2.29 (t=10),Train on post-break level
+PTC-071,Middle East & Africa,2023-11,level_shift,Median level x2.35 (t=10),Train on post-break level
+PTC-072,Asia Pacific,2023-04,level_shift,Median level x3.02 (t=10),Train on post-break level
+PTC-072,India,2023-11,level_shift,Median level x3.50 (t=12),Train on post-break level
+PTC-072,Latin America,2023-01,level_shift,Median level x2.98 (t=9),Train on post-break level
+PTC-072,North America,2024-05,level_shift,Median level x2.31 (t=8),Train on post-break level
+PTC-074,India,2021-08,level_shift,Median level x0.53 (t=8),Train on post-break level
+PTC-074,North America,2022-03,level_shift,Median level x0.52 (t=13),Train on post-break level
+PTC-075,Europe,2023-09,level_shift,Median level x0.60 (t=8),Train on post-break level
+PTC-075,North America,2022-01,level_shift,Median level x0.46 (t=12),Train on post-break level
+PTC-076,India,2023-12,level_shift,Median level x0.45 (t=11),Train on post-break level
+PTC-076,North America,2024-01,level_shift,Median level x0.62 (t=10),Train on post-break level
+PTC-077,Europe,2022-05,level_shift,Median level x0.61 (t=11),Train on post-break level
+PTC-077,North America,2022-05,level_shift,Median level x0.56 (t=12),Train on post-break level
+PTC-082,Europe,2022-05,level_shift,Median level x2.98 (t=18),Train on post-break level
+PTC-082,Europe,2023-04,cycle_change,Order frequency 100% -> 33% of months,Use recent cycle for order-month phase
+THM-001,Asia Pacific,2022-09,level_shift,Median level x0.52 (t=10),Train on post-break level
+THM-001,India,2022-02,level_shift,Median level x0.49 (t=10),Train on post-break level
+THM-001,Latin America,2021-12,level_shift,Median level x0.58 (t=8),Train on post-break level
+THM-001,North America,2021-12,level_shift,Median level x0.41 (t=14),Train on post-break level
+THM-002,Asia Pacific,2021-10,level_shift,Median level x0.61 (t=8),Train on post-break level
+THM-002,Europe,2022-09,level_shift,Median level x0.52 (t=14),Train on post-break level
+THM-002,India,2021-07,level_shift,Median level x0.49 (t=12),Train on post-break level
+THM-002,Latin America,2022-04,level_shift,Median level x0.54 (t=9),Train on post-break level
+THM-002,North America,2021-11,level_shift,Median level x0.62 (t=8),Train on post-break level
+THM-003,Latin America,2025-01,customer_switch,Meridian Assembly -> Solaris Automotive; level x1.32,Use post-switch level only
+THM-006,Europe,2023-04,level_shift,Median level x0.51 (t=12),Train on post-break level
+THM-006,India,2023-02,level_shift,Median level x0.50 (t=15),Train on post-break level
+THM-006,North America,2022-12,level_shift,Median level x0.51 (t=19),Train on post-break level
+THM-009,Europe,2021-11,level_shift,Median level x0.49 (t=10),Train on post-break level
+THM-010,Asia Pacific,2024-05,level_shift,Median level x2.25 (t=9),Train on post-break level
+THM-010,Middle East & Africa,2024-04,level_shift,Median level x2.57 (t=9),Train on post-break level
+THM-015,North America,2025-07,lost_account,No orders since 2025-06,Forecast zero; flag to sales/account team
+THM-015,North America,2026-01,cycle_change,Order frequency 100% -> 33% of months,Use recent cycle for order-month phase
+THM-017,Europe,2023-01,customer_switch,Solaris Automotive -> Nexon Motor Group; level x1.71,Use post-switch level only
+THM-020,India,2025-01,customer_switch,Orion Driveline -> Crestline Manufacturing; level x0.83,Use post-switch level only
+THM-021,Asia Pacific,2022-04,level_shift,Median level x0.62 (t=9),Train on post-break level
+THM-021,Europe,2021-11,level_shift,Median level x0.63 (t=9),Train on post-break level
+THM-022,North America,2022-03,level_shift,Median level x0.68 (t=8),Train on post-break level
+THM-026,Latin America,2023-05,customer_switch,Vantara Auto -> Quantum Drive Systems; level x1.74,Use post-switch level only
+THM-032,Asia Pacific,2021-04,level_shift,Median level x0.60 (t=9),Train on post-break level
+THM-032,Europe,2022-03,level_shift,Median level x0.65 (t=10),Train on post-break level
+THM-032,North America,2022-06,level_shift,Median level x0.62 (t=10),Train on post-break level
+THM-033,Asia Pacific,2023-12,level_shift,Median level x0.56 (t=10),Train on post-break level
+THM-033,Latin America,2025-10,level_shift,Median level x0.55 (t=8),Train on post-break level
+THM-035,Asia Pacific,2021-12,level_shift,Median level x0.61 (t=9),Train on post-break level
+THM-035,Europe,2023-12,level_shift,Median level x0.48 (t=12),Train on post-break level
+THM-035,India,2023-03,level_shift,Median level x0.41 (t=15),Train on post-break level
+THM-036,Asia Pacific,2022-04,level_shift,Median level x0.58 (t=8),Train on post-break level
+THM-036,Europe,2023-11,level_shift,Median level x0.68 (t=9),Train on post-break level
+THM-037,Asia Pacific,2022-05,level_shift,Median level x0.59 (t=11),Train on post-break level
+THM-037,Europe,2022-08,level_shift,Median level x0.54 (t=12),Train on post-break level
+THM-037,India,2022-07,level_shift,Median level x0.39 (t=15),Train on post-break level
+THM-037,Latin America,2023-01,level_shift,Median level x0.58 (t=9),Train on post-break level
+THM-037,North America,2022-06,level_shift,Median level x0.46 (t=11),Train on post-break level
+THM-038,Asia Pacific,2024-03,level_shift,Median level x0.68 (t=9),Train on post-break level
+THM-039,Asia Pacific,2022-04,level_shift,Median level x0.40 (t=20),Train on post-break level
+THM-039,Europe,2022-06,level_shift,Median level x0.43 (t=14),Train on post-break level
+THM-039,India,2022-05,level_shift,Median level x0.45 (t=13),Train on post-break level
+THM-039,North America,2022-12,level_shift,Median level x0.46 (t=12),Train on post-break level
+THM-040,Europe,2023-10,level_shift,Median level x0.54 (t=10),Train on post-break level
+THM-040,India,2021-12,level_shift,Median level x0.64 (t=9),Train on post-break level
+THM-040,North America,2022-12,level_shift,Median level x0.70 (t=8),Train on post-break level
+THM-041,Latin America,2021-10,level_shift,Median level x0.47 (t=14),Train on post-break level
+THM-042,Asia Pacific,2022-01,level_shift,Median level x0.48 (t=10),Train on post-break level
+THM-042,Europe,2021-07,level_shift,Median level x0.57 (t=13),Train on post-break level
+THM-042,Latin America,2021-11,level_shift,Median level x0.50 (t=12),Train on post-break level
+THM-042,North America,2021-10,level_shift,Median level x0.58 (t=13),Train on post-break level
+THM-043,India,2021-07,level_shift,Median level x0.68 (t=9),Train on post-break level
+THM-044,Europe,2021-09,level_shift,Median level x0.64 (t=10),Train on post-break level
+THM-044,India,2022-11,level_shift,Median level x0.47 (t=13),Train on post-break level
+THM-044,Latin America,2023-04,level_shift,Median level x0.18 (t=28),Train on post-break level
+THM-044,Latin America,2023-10,cycle_change,Order frequency 58% -> 100% of months,Use recent cycle for order-month phase
+THM-045,India,2022-05,level_shift,Median level x0.59 (t=11),Train on post-break level
+THM-045,Latin America,2023-01,level_shift,Median level x0.36 (t=15),Train on post-break level
+THM-046,Asia Pacific,2022-01,level_shift,Median level x0.49 (t=9),Train on post-break level
+THM-046,Latin America,2021-03,level_shift,Median level x0.43 (t=11),Train on post-break level
+THM-046,North America,2021-05,level_shift,Median level x0.51 (t=11),Train on post-break level
+THM-047,Europe,2021-08,level_shift,Median level x0.56 (t=12),Train on post-break level
+THM-047,India,2025-01,customer_switch,Apex Tier One -> Helios Auto Parts; level x1.72,Use post-switch level only
+THM-049,Latin America,2022-03,level_shift,Median level x0.60 (t=10),Train on post-break level
+THM-051,India,2021-12,level_shift,Median level x0.52 (t=9),Train on post-break level
+THM-056,Asia Pacific,2021-02,level_shift,Median level x0.54 (t=10),Train on post-break level
+THM-058,Europe,2024-10,level_shift,Median level x2.65 (t=9),Train on post-break level
+THM-058,India,2022-10,level_shift,Median level x3.17 (t=12),Train on post-break level
+THM-058,Middle East & Africa,2023-07,level_shift,Median level x3.88 (t=9),Train on post-break level
+THM-058,North America,2024-01,level_shift,Median level x2.62 (t=15),Train on post-break level
+THM-059,Asia Pacific,2023-03,level_shift,Median level x3.00 (t=15),Train on post-break level
+THM-059,Europe,2023-06,level_shift,Median level x3.21 (t=13),Train on post-break level
+THM-059,India,2022-12,level_shift,Median level x3.42 (t=16),Train on post-break level
+THM-059,Latin America,2022-12,level_shift,Median level x5.64 (t=17),Train on post-break level
+THM-059,North America,2023-10,level_shift,Median level x3.15 (t=16),Train on post-break level
+THM-061,Europe,2024-02,level_shift,Median level x2.28 (t=13),Train on post-break level
+THM-061,India,2024-04,level_shift,Median level x2.27 (t=10),Train on post-break level
+THM-061,Middle East & Africa,2024-01,level_shift,Median level x2.91 (t=9),Train on post-break level
+THM-061,North America,2023-04,level_shift,Median level x3.26 (t=16),Train on post-break level
+THM-064,Europe,2022-09,level_shift,Median level x4.24 (t=9),Train on post-break level
+THM-064,North America,2022-09,level_shift,Median level x2.03 (t=11),Train on post-break level
+THM-069,Latin America,2024-01,level_shift,Median level x0.65 (t=11),Train on post-break level
+THM-075,Middle East & Africa,2023-07,level_shift,Median level x2.37 (t=10),Train on post-break level
+THM-079,Europe,2023-07,level_shift,Median level x2.23 (t=12),Train on post-break level
+THM-079,India,2023-08,level_shift,Median level x2.98 (t=16),Train on post-break level
+THM-079,Latin America,2022-09,level_shift,Median level x3.14 (t=15),Train on post-break level
+THM-079,North America,2023-04,level_shift,Median level x2.96 (t=15),Train on post-break level
+ALL,Middle East & Africa,2022-01,region_launch,EV-024 MEA region opened; volumes ramp for ~2 years,Level estimated from trailing history only

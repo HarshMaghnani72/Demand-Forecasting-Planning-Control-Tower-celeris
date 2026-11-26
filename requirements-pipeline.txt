@@ -1,0 +1,5 @@
+-r requirements.txt
+scikit-learn
+lightgbm>=4
+statsmodels
+pytest

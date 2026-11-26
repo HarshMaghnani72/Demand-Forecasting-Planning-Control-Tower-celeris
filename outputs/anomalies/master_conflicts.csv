@@ -1,0 +1,2 @@
+SKU_ID,Conflict,Detail,Resolution
+BSS-018,sales_before_launch,"Master Launch_Date 2025-06, first sale 2025-02",Master launch date treated as stale; transactions trusted

@@ -1,0 +1,471 @@
+target,model,dim,key,n,wape,bias
+event-neutral demand,snaive,overall,ALL,1425405,0.3682065224835667,-0.05539430283794391
+event-neutral demand,snaive,Family_n,Brake & Safety Systems,199370,0.3517110757428332,-0.028390885264464365
+event-neutral demand,snaive,Family_n,Chassis & Structural,206721,0.3691480208811554,-0.08790270034626778
+event-neutral demand,snaive,Family_n,Electrical Assemblies,203401,0.4012613752333731,-0.09657685029375065
+event-neutral demand,snaive,Family_n,Hydraulic Systems,216453,0.3882820298478933,-0.08683276760106345
+event-neutral demand,snaive,Family_n,Powertrain Components,204739,0.3604224658191323,-0.007266589881096224
+event-neutral demand,snaive,Family_n,Precision Machined Parts,206487,0.36296673910703,-0.035179670739434066
+event-neutral demand,snaive,Family_n,Thermal Management,188234,0.36201674814821777,-0.06807965943416132
+event-neutral demand,snaive,Region_n,Asia Pacific,237838,0.3505233361518653,-0.04743676697665619
+event-neutral demand,snaive,Region_n,Europe,238573,0.3332295583362491,-0.053604570507066567
+event-neutral demand,snaive,Region_n,India,240643,0.37760188530528294,-0.05377950329389229
+event-neutral demand,snaive,Region_n,Latin America,237169,0.4093233585801825,-0.050514778298872236
+event-neutral demand,snaive,Region_n,Middle East & Africa,240633,0.46697580110060244,-0.11018654583742983
+event-neutral demand,snaive,Region_n,North America,230549,0.328107417786303,-0.04394312775886404
+event-neutral demand,snaive,Channel_n,Aftermarket,229956,0.35556239958352576,-0.07013407864367145
+event-neutral demand,snaive,Channel_n,Direct OEM,528738,0.3534229292947425,-0.04232966721567302
+event-neutral demand,snaive,Channel_n,Export,212627,0.4160116332309344,-0.07954087217982117
+event-neutral demand,snaive,Channel_n,Tier-1 Distributor,454084,0.37622495959740804,-0.05644417025378528
+event-neutral demand,snaive,hb,1-3,221873,0.3594155694870129,-0.06646024717254673
+event-neutral demand,snaive,hb,4-6,223489,0.36056443391938336,-0.05478412353821462
+event-neutral demand,snaive,hb,7-12,450455,0.36321569158537526,-0.03223121684663229
+event-neutral demand,snaive,hb,13-19,529588,0.37939738409248824,-0.07066813096991004
+event-neutral demand,snaive,fold,2023-03,55670,0.39086269231861953,-0.08957008142046514
+event-neutral demand,snaive,fold,2023-04,55820,0.38882759031367875,-0.0887158809347516
+event-neutral demand,snaive,fold,2023-05,55976,0.38978088989589305,-0.07989517465104926
+event-neutral demand,snaive,fold,2023-06,56128,0.39040238840405483,-0.08434524245141604
+event-neutral demand,snaive,fold,2023-07,56283,0.3889960919894661,-0.08502686224206171
+event-neutral demand,snaive,fold,2023-08,56426,0.38692852085754925,-0.08441175412889682
+event-neutral demand,snaive,fold,2023-09,56563,0.38433164126783337,-0.08884322117304606
+event-neutral demand,snaive,fold,2023-10,56688,0.38205156587628913,-0.08841898646560989
+event-neutral demand,snaive,fold,2023-11,56806,0.3776933704492884,-0.09097155510451811
+event-neutral demand,snaive,fold,2023-12,56900,0.3687633276340157,-0.10508903275103137
+event-neutral demand,snaive,fold,2024-01,56989,0.36342811323820534,-0.09161599239258805
+event-neutral demand,snaive,fold,2024-02,57074,0.3606821307671878,-0.08318204874461592
+event-neutral demand,snaive,fold,2024-03,57154,0.3583471236090634,-0.07844309651006122
+event-neutral demand,snaive,fold,2024-04,57232,0.35620096402774437,-0.07394581570439938
+event-neutral demand,snaive,fold,2024-05,57306,0.35417266716932994,-0.0708725359604653
+event-neutral demand,snaive,fold,2024-06,57376,0.35449904982954317,-0.0628016793124211
+event-neutral demand,snaive,fold,2024-07,57446,0.3546102600726891,-0.05511639908458946
+event-neutral demand,snaive,fold,2024-08,57510,0.35408081834691446,-0.04437606970622218
+event-neutral demand,snaive,fold,2024-09,57563,0.35359872164417283,-0.029826723103093214
+event-neutral demand,snaive,fold,2024-10,57627,0.35498209495513033,-0.015850409258937413
+event-neutral demand,snaive,fold,2024-11,57687,0.35649861665428345,-0.0018293091884880423
+event-neutral demand,snaive,fold,2024-12,57735,0.3583778809893673,0.012366826518256172
+event-neutral demand,snaive,fold,2025-01,57783,0.3597822723418047,0.023545922278080007
+event-neutral demand,snaive,fold,2025-02,57817,0.36009019296249095,0.03497685746654143
+event-neutral demand,snaive,fold,2025-03,57846,0.35950089433472043,0.040666187994855725
+event-neutral demand,seasonal_level,overall,ALL,1425405,0.4920825385516278,-0.039389732035143184
+event-neutral demand,seasonal_level,Family_n,Brake & Safety Systems,199370,0.4663656107972113,-0.015531446371763812
+event-neutral demand,seasonal_level,Family_n,Chassis & Structural,206721,0.47397719612985123,-0.07240050910207882
+event-neutral demand,seasonal_level,Family_n,Electrical Assemblies,203401,0.5136148810579577,-0.08416789433109871
+event-neutral demand,seasonal_level,Family_n,Hydraulic Systems,216453,0.5359103268683955,-0.07021858682738713
+event-neutral demand,seasonal_level,Family_n,Powertrain Components,204739,0.48617373804283265,0.012781437287885614
+event-neutral demand,seasonal_level,Family_n,Precision Machined Parts,206487,0.492362893529354,-0.0184615584441912
+event-neutral demand,seasonal_level,Family_n,Thermal Management,188234,0.49683496503881797,-0.0503171545104782
+event-neutral demand,seasonal_level,Region_n,Asia Pacific,237838,0.49078779595544914,-0.032389183487965656
+event-neutral demand,seasonal_level,Region_n,Europe,238573,0.48596791908494624,-0.02745350006685175
+event-neutral demand,seasonal_level,Region_n,India,240643,0.5039301853082977,-0.043689870662443314
+event-neutral demand,seasonal_level,Region_n,Latin America,237169,0.5057921452077606,-0.036990235786374615
+event-neutral demand,seasonal_level,Region_n,Middle East & Africa,240633,0.54125438665345,-0.09292217167941424
+event-neutral demand,seasonal_level,Region_n,North America,230549,0.45242225184408696,-0.03007215790449901
+event-neutral demand,seasonal_level,Channel_n,Aftermarket,229956,0.48225919931630884,-0.05302370399597403
+event-neutral demand,seasonal_level,Channel_n,Direct OEM,528738,0.4911761856505155,-0.026464759022894115
+event-neutral demand,seasonal_level,Channel_n,Export,212627,0.5044178791344046,-0.06121219621330662
+event-neutral demand,seasonal_level,Channel_n,Tier-1 Distributor,454084,0.4935835421120846,-0.04162061899748383
+event-neutral demand,seasonal_level,hb,1-3,221873,0.4697688290905694,-0.02962005120362801
+event-neutral demand,seasonal_level,hb,4-6,223489,0.4823341830641369,-0.035044194077382726
+event-neutral demand,seasonal_level,hb,7-12,450455,0.4946544604552058,-0.038905618406213115
+event-neutral demand,seasonal_level,hb,13-19,529588,0.5034469834197842,-0.045766810225701206
+event-neutral demand,seasonal_level,fold,2023-03,55670,0.49698508802653063,-0.06977511380009861
+event-neutral demand,seasonal_level,fold,2023-04,55820,0.4967324050777756,-0.07282592637477735
+event-neutral demand,seasonal_level,fold,2023-05,55976,0.5001902579867166,-0.0723952380571683
+event-neutral demand,seasonal_level,fold,2023-06,56128,0.49974326486358306,-0.07360476157774361
+event-neutral demand,seasonal_level,fold,2023-07,56283,0.4986515140626672,-0.07333821882086261
+event-neutral demand,seasonal_level,fold,2023-08,56426,0.49508629413204347,-0.07398246359400286
+event-neutral demand,seasonal_level,fold,2023-09,56563,0.4954287416928799,-0.07776733591244146
+event-neutral demand,seasonal_level,fold,2023-10,56688,0.4942974968143604,-0.07848301134236939
+event-neutral demand,seasonal_level,fold,2023-11,56806,0.49411649322646045,-0.0802859524561648
+event-neutral demand,seasonal_level,fold,2023-12,56900,0.49184710665562625,-0.09211557490466911
+event-neutral demand,seasonal_level,fold,2024-01,56989,0.4921475236007436,-0.07936302094934077
+event-neutral demand,seasonal_level,fold,2024-02,57074,0.4889396225440672,-0.07045266890338815
+event-neutral demand,seasonal_level,fold,2024-03,57154,0.4888826111187528,-0.06466041972122774
+event-neutral demand,seasonal_level,fold,2024-04,57232,0.48754178091644573,-0.05991054305485505
+event-neutral demand,seasonal_level,fold,2024-05,57306,0.48996174450056074,-0.05466273362994302
+event-neutral demand,seasonal_level,fold,2024-06,57376,0.4893904576861598,-0.04646028008956342
+event-neutral demand,seasonal_level,fold,2024-07,57446,0.4870149407986834,-0.038353096714533214
+event-neutral demand,seasonal_level,fold,2024-08,57510,0.4839678819829783,-0.026993489184642325
+event-neutral demand,seasonal_level,fold,2024-09,57563,0.48426691904862457,-0.009637141016760763
+event-neutral demand,seasonal_level,fold,2024-10,57627,0.4873633765110269,0.00693666088331343
+event-neutral demand,seasonal_level,fold,2024-11,57687,0.49067735951860997,0.022160960411646228
+event-neutral demand,seasonal_level,fold,2024-12,57735,0.4909712928216464,0.03687897557374696
+event-neutral demand,seasonal_level,fold,2025-01,57783,0.4937850413531264,0.04896582342328761
+event-neutral demand,seasonal_level,fold,2025-02,57817,0.4922016302631894,0.0588008210606809
+event-neutral demand,seasonal_level,fold,2025-03,57846,0.4926376174351287,0.0603657017622932
+event-neutral demand,croston_sba,overall,ALL,1425405,0.5038513559845961,-0.10250830070321652
+event-neutral demand,croston_sba,Family_n,Brake & Safety Systems,199370,0.473598651837452,-0.07702382097607234
+event-neutral demand,croston_sba,Family_n,Chassis & Structural,206721,0.4884681068338568,-0.13239749280632362
+event-neutral demand,croston_sba,Family_n,Electrical Assemblies,203401,0.5279010910808151,-0.14202648549564398
+event-neutral demand,croston_sba,Family_n,Hydraulic Systems,216453,0.5507208155317743,-0.13415678870062164
+event-neutral demand,croston_sba,Family_n,Powertrain Components,204739,0.4951749838543231,-0.05828377971971845
+event-neutral demand,croston_sba,Family_n,Precision Machined Parts,206487,0.5022091477278798,-0.08112127040938846
+event-neutral demand,croston_sba,Family_n,Thermal Management,188234,0.5117803561338681,-0.11465420955629711
+event-neutral demand,croston_sba,Region_n,Asia Pacific,237838,0.500864699120077,-0.09507177987941806
+event-neutral demand,croston_sba,Region_n,Europe,238573,0.5125116614267331,-0.10097197921497472
+event-neutral demand,croston_sba,Region_n,India,240643,0.5080893613146749,-0.10183602051629978
+event-neutral demand,croston_sba,Region_n,Latin America,237169,0.5142842460282342,-0.09978863929895548
+event-neutral demand,croston_sba,Region_n,Middle East & Africa,240633,0.5434730749958019,-0.1470288475298851
+event-neutral demand,croston_sba,Region_n,North America,230549,0.4656713561531513,-0.09254206102953556
+event-neutral demand,croston_sba,Channel_n,Aftermarket,229956,0.4962482182509798,-0.1133734346349571
+event-neutral demand,croston_sba,Channel_n,Direct OEM,528738,0.5039213667965151,-0.09008007102904785
+event-neutral demand,croston_sba,Channel_n,Export,212627,0.5125584886408266,-0.12342086410345252
+event-neutral demand,croston_sba,Channel_n,Tier-1 Distributor,454084,0.5043233731391094,-0.10575995231479951
+event-neutral demand,croston_sba,hb,1-3,221873,0.4830411812237269,-0.0946082410103764
+event-neutral demand,croston_sba,hb,4-6,223489,0.4953416999332316,-0.09792890240241868
+event-neutral demand,croston_sba,hb,7-12,450455,0.5059176774508751,-0.10106140729895405
+event-neutral demand,croston_sba,hb,13-19,529588,0.5144859919764094,-0.10901342058278242
+event-neutral demand,croston_sba,fold,2023-03,55670,0.5120213519938667,-0.1382202762032198
+event-neutral demand,croston_sba,fold,2023-04,55820,0.5121402114912372,-0.13819114520613318
+event-neutral demand,croston_sba,fold,2023-05,55976,0.515222111689455,-0.13065916269223316
+event-neutral demand,croston_sba,fold,2023-06,56128,0.5143051228203399,-0.12893750263941886
+event-neutral demand,croston_sba,fold,2023-07,56283,0.5119239280571652,-0.12458595178006632
+event-neutral demand,croston_sba,fold,2023-08,56426,0.5064540416241042,-0.13192292605032643
+event-neutral demand,croston_sba,fold,2023-09,56563,0.5067189965388346,-0.135380323055406
+event-neutral demand,croston_sba,fold,2023-10,56688,0.5068106974420107,-0.13776911255853883
+event-neutral demand,croston_sba,fold,2023-11,56806,0.5078643560251013,-0.13969600180901665
+event-neutral demand,croston_sba,fold,2023-12,56900,0.507985966429523,-0.15540637609030727
+event-neutral demand,croston_sba,fold,2024-01,56989,0.5091839719836658,-0.14221888304495056
+event-neutral demand,croston_sba,fold,2024-02,57074,0.5048404247520106,-0.14067386552671626
+event-neutral demand,croston_sba,fold,2024-03,57154,0.5042659845278016,-0.1347984643986154
+event-neutral demand,croston_sba,fold,2024-04,57232,0.5023746762264194,-0.1275103287316153
+event-neutral demand,croston_sba,fold,2024-05,57306,0.5046480941423501,-0.11513151719633535
+event-neutral demand,croston_sba,fold,2024-06,57376,0.5032133910170904,-0.10423298784053023
+event-neutral demand,croston_sba,fold,2024-07,57446,0.5006447574919435,-0.09141481134239238
+event-neutral demand,croston_sba,fold,2024-08,57510,0.4943964294755564,-0.08720285585787443
+event-neutral demand,croston_sba,fold,2024-09,57563,0.49318767698809346,-0.07106167152115277
+event-neutral demand,croston_sba,fold,2024-10,57627,0.4936879685144923,-0.05608579542902745
+event-neutral demand,croston_sba,fold,2024-11,57687,0.49502685634851157,-0.04122495068738081
+event-neutral demand,croston_sba,fold,2024-12,57735,0.4952616316978642,-0.0318898550304136
+event-neutral demand,croston_sba,fold,2025-01,57783,0.49912028391691987,-0.01925410281178617
+event-neutral demand,croston_sba,fold,2025-02,57817,0.4973487122890992,-0.01846794234282901
+event-neutral demand,croston_sba,fold,2025-03,57846,0.4980173803842066,-0.01661265160650829
+event-neutral demand,lgb_v1,overall,ALL,1425405,0.29189906606898736,-0.030392965495070506
+event-neutral demand,lgb_v1,Family_n,Brake & Safety Systems,199370,0.2802744018717228,0.009100322349564916
+event-neutral demand,lgb_v1,Family_n,Chassis & Structural,206721,0.2941476272716331,-0.049008294572805755
+event-neutral demand,lgb_v1,Family_n,Electrical Assemblies,203401,0.33139198846981105,-0.01714179156849244
+event-neutral demand,lgb_v1,Family_n,Hydraulic Systems,216453,0.30629730721910925,-0.07746745494057973
+event-neutral demand,lgb_v1,Family_n,Powertrain Components,204739,0.28002163321223944,0.0028688419061876297
+event-neutral demand,lgb_v1,Family_n,Precision Machined Parts,206487,0.2887010558078063,-0.03973635010949657
+event-neutral demand,lgb_v1,Family_n,Thermal Management,188234,0.2803828609378574,-0.050258369017076886
+event-neutral demand,lgb_v1,Region_n,Asia Pacific,237838,0.273918250071718,-0.0228762060799284
+event-neutral demand,lgb_v1,Region_n,Europe,238573,0.2649200426541962,-0.03481562741582534
+event-neutral demand,lgb_v1,Region_n,India,240643,0.3028057837838851,-0.03717915271425103
+event-neutral demand,lgb_v1,Region_n,Latin America,237169,0.32160978529653306,-0.03650961828209933
+event-neutral demand,lgb_v1,Region_n,Middle East & Africa,240633,0.3758099743112275,-0.032092527623900184
+event-neutral demand,lgb_v1,Region_n,North America,230549,0.25962689333091865,-0.020618662163657847
+event-neutral demand,lgb_v1,Channel_n,Aftermarket,229956,0.28376439962822,-0.07692934771946362
+event-neutral demand,lgb_v1,Channel_n,Direct OEM,528738,0.2822281333397035,-0.019781331945255633
+event-neutral demand,lgb_v1,Channel_n,Export,212627,0.33533121662585796,-0.023076936448305847
+event-neutral demand,lgb_v1,Channel_n,Tier-1 Distributor,454084,0.29274937341154683,-0.02418667262669189
+event-neutral demand,lgb_v1,hb,1-3,221873,0.26782550583447523,-0.02559681009069747
+event-neutral demand,lgb_v1,hb,4-6,223489,0.277829287985637,-0.03306366676702838
+event-neutral demand,lgb_v1,hb,7-12,450455,0.2915896333335002,-0.03606262026043043
+event-neutral demand,lgb_v1,hb,13-19,529588,0.30828620947626434,-0.026467570682614846
+event-neutral demand,lgb_v1,fold,2023-03,55670,0.30202448579682417,-0.030522248893966767
+event-neutral demand,lgb_v1,fold,2023-04,55820,0.3007384240309305,-0.03887779374524976
+event-neutral demand,lgb_v1,fold,2023-05,55976,0.3022755626092607,-0.032238793399701864
+event-neutral demand,lgb_v1,fold,2023-06,56128,0.3016738914381378,-0.040214203095897995
+event-neutral demand,lgb_v1,fold,2023-07,56283,0.30011533013252495,-0.045671439333230056
+event-neutral demand,lgb_v1,fold,2023-08,56426,0.2999193105631712,-0.05105694847282036
+event-neutral demand,lgb_v1,fold,2023-09,56563,0.2945635099560345,-0.09227009724359636
+event-neutral demand,lgb_v1,fold,2023-10,56688,0.29206608814244367,-0.09177239512903569
+event-neutral demand,lgb_v1,fold,2023-11,56806,0.2901068694839641,-0.09401273043596316
+event-neutral demand,lgb_v1,fold,2023-12,56900,0.2882521574953021,-0.09840341665807141
+event-neutral demand,lgb_v1,fold,2024-01,56989,0.2869519998011414,-0.0955321125785406
+event-neutral demand,lgb_v1,fold,2024-02,57074,0.28590369763361073,-0.09333922398944638
+event-neutral demand,lgb_v1,fold,2024-03,57154,0.2837363632760677,-0.051084995337311354
+event-neutral demand,lgb_v1,fold,2024-04,57232,0.28293396544621996,-0.04528999851390472
+event-neutral demand,lgb_v1,fold,2024-05,57306,0.28371136322304025,-0.03487176747951099
+event-neutral demand,lgb_v1,fold,2024-06,57376,0.28518177549310175,-0.02688111498998881
+event-neutral demand,lgb_v1,fold,2024-07,57446,0.28530818981955447,-0.02440813982828905
+event-neutral demand,lgb_v1,fold,2024-08,57510,0.28679741483500115,-0.020902649600909796
+event-neutral demand,lgb_v1,fold,2024-09,57563,0.28542514976551636,0.005107176260218645
+event-neutral demand,lgb_v1,fold,2024-10,57627,0.2901290355578573,0.018325975604134674
+event-neutral demand,lgb_v1,fold,2024-11,57687,0.29317925951117535,0.028595627382604433
+event-neutral demand,lgb_v1,fold,2024-12,57735,0.29468660448282497,0.034200147537091885
+event-neutral demand,lgb_v1,fold,2025-01,57783,0.29589792403464665,0.0437209874932551
+event-neutral demand,lgb_v1,fold,2025-02,57817,0.2943829801179851,0.05056157005193688
+event-neutral demand,lgb_v1,fold,2025-03,57846,0.2932982580138337,0.07523802359725358
+event-neutral demand,lgb,overall,ALL,1425405,0.2906925260531277,-0.031399884309858794
+event-neutral demand,lgb,Family_n,Brake & Safety Systems,199370,0.2784094571236664,0.005738262394575757
+event-neutral demand,lgb,Family_n,Chassis & Structural,206721,0.29284143479373415,-0.048217024376066064
+event-neutral demand,lgb,Family_n,Electrical Assemblies,203401,0.33093006938766056,-0.01955131474467469
+event-neutral demand,lgb,Family_n,Hydraulic Systems,216453,0.305568356007643,-0.08022634903653766
+event-neutral demand,lgb,Family_n,Powertrain Components,204739,0.27810833490002473,0.0018949377094291688
+event-neutral demand,lgb,Family_n,Precision Machined Parts,206487,0.2874965285398462,-0.03941435914209645
+event-neutral demand,lgb,Family_n,Thermal Management,188234,0.2798205302821631,-0.04936787471817086
+event-neutral demand,lgb,Region_n,Asia Pacific,237838,0.2722114461834904,-0.024638662588124718
+event-neutral demand,lgb,Region_n,Europe,238573,0.26346234077593395,-0.03613677572656592
+event-neutral demand,lgb,Region_n,India,240643,0.301911217772858,-0.03775613028400609
+event-neutral demand,lgb,Region_n,Latin America,237169,0.3208749328934573,-0.039208157612430614
+event-neutral demand,lgb,Region_n,Middle East & Africa,240633,0.375533921476829,-0.029111039497592597
+event-neutral demand,lgb,Region_n,North America,230549,0.257999900529688,-0.02147678526708994
+event-neutral demand,lgb,Channel_n,Aftermarket,229956,0.2828248892224338,-0.07542923598840545
+event-neutral demand,lgb,Channel_n,Direct OEM,528738,0.2808853671384214,-0.020987132425954128
+event-neutral demand,lgb,Channel_n,Export,212627,0.3350901103672905,-0.023154628185831173
+event-neutral demand,lgb,Channel_n,Tier-1 Distributor,454084,0.2912451099749972,-0.026476934797278927
+event-neutral demand,lgb,hb,1-3,221873,0.2667727294458571,-0.02262949170226743
+event-neutral demand,lgb,hb,4-6,223489,0.27760449450965724,-0.029897232553353477
+event-neutral demand,lgb,hb,7-12,450455,0.2906694257400441,-0.03736031572344848
+event-neutral demand,lgb,hb,13-19,529588,0.306355480200825,-0.0306732271959418
+event-neutral demand,lgb,fold,2023-03,55670,0.2999994422976422,-0.031252569453311625
+event-neutral demand,lgb,fold,2023-04,55820,0.29919806609518335,-0.039255252680063295
+event-neutral demand,lgb,fold,2023-05,55976,0.30095608757592207,-0.03247044548033788
+event-neutral demand,lgb,fold,2023-06,56128,0.3004703627918156,-0.04067473732549746
+event-neutral demand,lgb,fold,2023-07,56283,0.2985926630278857,-0.045683389812529056
+event-neutral demand,lgb,fold,2023-08,56426,0.2982389403095634,-0.05302981460056056
+event-neutral demand,lgb,fold,2023-09,56563,0.2938716437422832,-0.09081640480946311
+event-neutral demand,lgb,fold,2023-10,56688,0.29147355376985434,-0.09063633334344427
+event-neutral demand,lgb,fold,2023-11,56806,0.28951634549733996,-0.09272263037133639
+event-neutral demand,lgb,fold,2023-12,56900,0.28815332330161353,-0.09745805360764916
+event-neutral demand,lgb,fold,2024-01,56989,0.28684587302470343,-0.09523991968346619
+event-neutral demand,lgb,fold,2024-02,57074,0.28593757113368057,-0.09308781370828156
+event-neutral demand,lgb,fold,2024-03,57154,0.2823289966849677,-0.052035714873778345
+event-neutral demand,lgb,fold,2024-04,57232,0.28113615696338934,-0.04645428417085932
+event-neutral demand,lgb,fold,2024-05,57306,0.2816417162577531,-0.037023333193708
+event-neutral demand,lgb,fold,2024-06,57376,0.2830344153308812,-0.029762959048979548
+event-neutral demand,lgb,fold,2024-07,57446,0.28286566711309163,-0.02809758658495125
+event-neutral demand,lgb,fold,2024-08,57510,0.2845819625499031,-0.024136037689254833
+event-neutral demand,lgb,fold,2024-09,57563,0.28421780242668826,0.0035089370005309795
+event-neutral demand,lgb,fold,2024-10,57627,0.28876125132565067,0.016594562611904617
+event-neutral demand,lgb,fold,2024-11,57687,0.2923293667066584,0.0265674379418713
+event-neutral demand,lgb,fold,2024-12,57735,0.29344309592749773,0.031030673064776304
+event-neutral demand,lgb,fold,2025-01,57783,0.2950060760142372,0.04045862672857261
+event-neutral demand,lgb,fold,2025-02,57817,0.29323959600195726,0.04688225927213492
+event-neutral demand,lgb,fold,2025-03,57846,0.29315614125820616,0.07786917861255428
+unconstrained demand incl. events,snaive,overall,ALL,1425405,0.3729866157899693,-0.06190111812964655
+unconstrained demand incl. events,snaive,Family_n,Brake & Safety Systems,199370,0.35668533449692214,-0.03436900665656156
+unconstrained demand incl. events,snaive,Family_n,Chassis & Structural,206721,0.37356650778200645,-0.09386487422039531
+unconstrained demand incl. events,snaive,Family_n,Electrical Assemblies,203401,0.40616694249903934,-0.10456915476006273
+unconstrained demand incl. events,snaive,Family_n,Hydraulic Systems,216453,0.3950953545232788,-0.0955417496207019
+unconstrained demand incl. events,snaive,Family_n,Powertrain Components,204739,0.3644342988254133,-0.012933165291728926
+unconstrained demand incl. events,snaive,Family_n,Precision Machined Parts,206487,0.36711933857472695,-0.04068501520679065
+unconstrained demand incl. events,snaive,Family_n,Thermal Management,188234,0.36646232639945664,-0.07463225045193064
+unconstrained demand incl. events,snaive,Region_n,Asia Pacific,237838,0.35445984266734976,-0.05492500297410803
+unconstrained demand incl. events,snaive,Region_n,Europe,238573,0.3406467726433179,-0.057507623400669276
+unconstrained demand incl. events,snaive,Region_n,India,240643,0.38116879059934083,-0.06019292501915765
+unconstrained demand incl. events,snaive,Region_n,Latin America,237169,0.41260590987460627,-0.0568189547496304
+unconstrained demand incl. events,snaive,Region_n,Middle East & Africa,240633,0.4716197024803357,-0.11425526467230852
+unconstrained demand incl. events,snaive,Region_n,North America,230549,0.3337359285154791,-0.05365867360226206
+unconstrained demand incl. events,snaive,Channel_n,Aftermarket,229956,0.35607853708592424,-0.06960244814319276
+unconstrained demand incl. events,snaive,Channel_n,Direct OEM,528738,0.35931724645727725,-0.051477944597246694
+unconstrained demand incl. events,snaive,Channel_n,Export,212627,0.41599526513892615,-0.0719109818683947
+unconstrained demand incl. events,snaive,Channel_n,Tier-1 Distributor,454084,0.3834972548834997,-0.0680715208076611
+unconstrained demand incl. events,snaive,hb,1-3,221873,0.3651526697654601,-0.07150615330022482
+unconstrained demand incl. events,snaive,hb,4-6,223489,0.3657553897861006,-0.05913503628906493
+unconstrained demand incl. events,snaive,hb,7-12,450455,0.36769753047101333,-0.03862916456558637
+unconstrained demand incl. events,snaive,hb,13-19,529588,0.38381973032264893,-0.0787643972799599
+unconstrained demand incl. events,snaive,fold,2023-03,55670,0.3970979490000418,-0.09445640184182559
+unconstrained demand incl. events,snaive,fold,2023-04,55820,0.39490098442605,-0.09310798353542568
+unconstrained demand incl. events,snaive,fold,2023-05,55976,0.3958044803559899,-0.08422436516642513
+unconstrained demand incl. events,snaive,fold,2023-06,56128,0.39621943081554684,-0.08833235877319744
+unconstrained demand incl. events,snaive,fold,2023-07,56283,0.39478216068705757,-0.08885601605720855
+unconstrained demand incl. events,snaive,fold,2023-08,56426,0.39264632017999535,-0.08820347310893703
+unconstrained demand incl. events,snaive,fold,2023-09,56563,0.39003536630882285,-0.0925703908377772
+unconstrained demand incl. events,snaive,fold,2023-10,56688,0.3872229565720809,-0.09312823406510048
+unconstrained demand incl. events,snaive,fold,2023-11,56806,0.38192368508511026,-0.09641061652596838
+unconstrained demand incl. events,snaive,fold,2023-12,56900,0.3728869454130936,-0.11000352443788661
+unconstrained demand incl. events,snaive,fold,2024-01,56989,0.36793808584993326,-0.09808231962088983
+unconstrained demand incl. events,snaive,fold,2024-02,57074,0.3650829932921891,-0.09086240599222288
+unconstrained demand incl. events,snaive,fold,2024-03,57154,0.36296213224191215,-0.08602326713032259
+unconstrained demand incl. events,snaive,fold,2024-04,57232,0.36085431749087094,-0.08163565531466324
+unconstrained demand incl. events,snaive,fold,2024-05,57306,0.358821022311734,-0.07872625402234967
+unconstrained demand incl. events,snaive,fold,2024-06,57376,0.3593986212338405,-0.07120263447468875
+unconstrained demand incl. events,snaive,fold,2024-07,57446,0.35918622479422885,-0.06300009338568373
+unconstrained demand incl. events,snaive,fold,2024-08,57510,0.3584623768309186,-0.05210400305263095
+unconstrained demand incl. events,snaive,fold,2024-09,57563,0.35782935568431307,-0.03756303593215356
+unconstrained demand incl. events,snaive,fold,2024-10,57627,0.3587717646807329,-0.023048938606648188
+unconstrained demand incl. events,snaive,fold,2024-11,57687,0.360425733736544,-0.009457121198593372
+unconstrained demand incl. events,snaive,fold,2024-12,57735,0.3627782097515678,0.003537104933015378
+unconstrained demand incl. events,snaive,fold,2025-01,57783,0.36403676561439186,0.014548674029507555
+unconstrained demand incl. events,snaive,fold,2025-02,57817,0.3641368638816254,0.026041168724237295
+unconstrained demand incl. events,snaive,fold,2025-03,57846,0.36353964121027954,0.0316459002602228
+unconstrained demand incl. events,seasonal_level,overall,ALL,1425405,0.49750042298175173,-0.04600679310066413
+unconstrained demand incl. events,seasonal_level,Family_n,Brake & Safety Systems,199370,0.4715111315582852,-0.021588689383418628
+unconstrained demand incl. events,seasonal_level,Family_n,Chassis & Structural,206721,0.479484462093319,-0.07846401729619933
+unconstrained demand incl. events,seasonal_level,Family_n,Electrical Assemblies,203401,0.5196826079889478,-0.09226997698296517
+unconstrained demand incl. events,seasonal_level,Family_n,Hydraulic Systems,216453,0.5424286164713344,-0.0790860202198906
+unconstrained demand incl. events,seasonal_level,Family_n,Powertrain Components,204739,0.4909861966200765,0.007000426665715264
+unconstrained demand incl. events,seasonal_level,Family_n,Precision Machined Parts,206487,0.497617553069542,-0.024062297840777562
+unconstrained demand incl. events,seasonal_level,Family_n,Thermal Management,188234,0.5017488154675716,-0.05699463863890261
+unconstrained demand incl. events,seasonal_level,Region_n,Asia Pacific,237838,0.4943977243461538,-0.03999571069428249
+unconstrained demand incl. events,seasonal_level,Region_n,Europe,238573,0.4954029922084875,-0.031464403239493934
+unconstrained demand incl. events,seasonal_level,Region_n,India,240643,0.5069766956866615,-0.05017167926935385
+unconstrained demand incl. events,seasonal_level,Region_n,Latin America,237169,0.5086791057515503,-0.043384209424562205
+unconstrained demand incl. events,seasonal_level,Region_n,Middle East & Africa,240633,0.5519929643582324,-0.09706983277346032
+unconstrained demand incl. events,seasonal_level,Region_n,North America,230549,0.4575833225297086,-0.039928661935035595
+unconstrained demand incl. events,seasonal_level,Channel_n,Aftermarket,229956,0.4829049410843268,-0.05248229101306598
+unconstrained demand incl. events,seasonal_level,Channel_n,Direct OEM,528738,0.49657930704828424,-0.03576458811888581
+unconstrained demand incl. events,seasonal_level,Channel_n,Export,212627,0.5127966895416409,-0.05343037543267032
+unconstrained demand incl. events,seasonal_level,Channel_n,Tier-1 Distributor,454084,0.5002819367258399,-0.053430638791988186
+unconstrained demand incl. events,seasonal_level,hb,1-3,221873,0.47743921649294074,-0.03486508347459181
+unconstrained demand incl. events,seasonal_level,hb,4-6,223489,0.4891970869364354,-0.03948597147929403
+unconstrained demand incl. events,seasonal_level,hb,7-12,450455,0.49997797694902796,-0.04525944146132511
+unconstrained demand incl. events,seasonal_level,hb,13-19,529588,0.5073436961584499,-0.05408001488784643
+unconstrained demand incl. events,seasonal_level,fold,2023-03,55670,0.5052959441451624,-0.07476767474865358
+unconstrained demand incl. events,seasonal_level,fold,2023-04,55820,0.5048694316883926,-0.07729461355460446
+unconstrained demand incl. events,seasonal_level,fold,2023-05,55976,0.5083487503221086,-0.07675971656742654
+unconstrained demand incl. events,seasonal_level,fold,2023-06,56128,0.5077793884504764,-0.07763864612329294
+unconstrained demand incl. events,seasonal_level,fold,2023-07,56283,0.5067179619967418,-0.07721628949673812
+unconstrained demand incl. events,seasonal_level,fold,2023-08,56426,0.5031780785326058,-0.07781737331949862
+unconstrained demand incl. events,seasonal_level,fold,2023-09,56563,0.5036040617046051,-0.08153981249307628
+unconstrained demand incl. events,seasonal_level,fold,2023-10,56688,0.5016169086031416,-0.08324358840825188
+unconstrained demand incl. events,seasonal_level,fold,2023-11,56806,0.5003223311042021,-0.08578894988473999
+unconstrained demand incl. events,seasonal_level,fold,2023-12,56900,0.49783898329898124,-0.09710131161261477
+unconstrained demand incl. events,seasonal_level,fold,2024-01,56989,0.4974498348707528,-0.08591657089645698
+unconstrained demand incl. events,seasonal_level,fold,2024-02,57074,0.4936384810396379,-0.07823966257165774
+unconstrained demand incl. events,seasonal_level,fold,2024-03,57154,0.49286816311451065,-0.0723539583182984
+unconstrained demand incl. events,seasonal_level,fold,2024-04,57232,0.49155275855297026,-0.06771692983632295
+unconstrained demand incl. events,seasonal_level,fold,2024-05,57306,0.493997100778145,-0.06265346972462701
+unconstrained demand incl. events,seasonal_level,fold,2024-06,57376,0.4936580502378435,-0.05500771797499601
+unconstrained demand incl. events,seasonal_level,fold,2024-07,57446,0.4909570524262946,-0.04637665665752697
+unconstrained demand incl. events,seasonal_level,fold,2024-08,57510,0.48778926498974884,-0.03486199186947071
+unconstrained demand incl. events,seasonal_level,fold,2024-09,57563,0.4879904473810018,-0.017534448718208688
+unconstrained demand incl. events,seasonal_level,fold,2024-10,57627,0.49064919711847316,-0.0004285437287174992
+unconstrained demand incl. events,seasonal_level,fold,2024-11,57687,0.4940692855392442,0.014349819770209521
+unconstrained demand incl. events,seasonal_level,fold,2024-12,57735,0.49483169585630665,0.027835462459638836
+unconstrained demand incl. events,seasonal_level,fold,2025-01,57783,0.49757781418743224,0.03974512729994998
+unconstrained demand incl. events,seasonal_level,fold,2025-02,57817,0.4958800116291552,0.049659443155619716
+unconstrained demand incl. events,seasonal_level,fold,2025-03,57846,0.4962717892159466,0.0511746625566655
+unconstrained demand incl. events,croston_sba,overall,ALL,1425405,0.508938417334581,-0.10869057626084386
+unconstrained demand incl. events,croston_sba,Family_n,Brake & Safety Systems,199370,0.4787232662039198,-0.0827027133995146
+unconstrained demand incl. events,croston_sba,Family_n,Chassis & Structural,206721,0.49350450790542133,-0.13806881427990048
+unconstrained demand incl. events,croston_sba,Family_n,Electrical Assemblies,203401,0.5337987099525304,-0.149616711132634
+unconstrained demand incl. events,croston_sba,Family_n,Hydraulic Systems,216453,0.5565765249524898,-0.14241443603124554
+unconstrained demand incl. events,croston_sba,Family_n,Powertrain Components,204739,0.4996356696463673,-0.06365914628161855
+unconstrained demand incl. events,croston_sba,Family_n,Precision Machined Parts,206487,0.5068462209310352,-0.08636446831546941
+unconstrained demand incl. events,croston_sba,Family_n,Thermal Management,188234,0.5165922205986209,-0.12087932196296364
+unconstrained demand incl. events,croston_sba,Region_n,Asia Pacific,237838,0.5043637867730859,-0.10218555021832731
+unconstrained demand incl. events,croston_sba,Region_n,Europe,238573,0.5206572245755248,-0.10467968300200059
+unconstrained demand incl. events,croston_sba,Region_n,India,240643,0.5111934422820475,-0.10792371825580528
+unconstrained demand incl. events,croston_sba,Region_n,Latin America,237169,0.5171436358113318,-0.10576565835215235
+unconstrained demand incl. events,croston_sba,Region_n,Middle East & Africa,240633,0.5542658860405665,-0.15092910300189247
+unconstrained demand incl. events,croston_sba,Region_n,North America,230549,0.4704596047233067,-0.10176373963779241
+unconstrained demand incl. events,croston_sba,Channel_n,Aftermarket,229956,0.496741669923941,-0.11286652529044086
+unconstrained demand incl. events,croston_sba,Channel_n,Direct OEM,528738,0.5089768303566835,-0.09877220612009358
+unconstrained demand incl. events,croston_sba,Channel_n,Export,212627,0.5206569711646752,-0.11615470479878617
+unconstrained demand incl. events,croston_sba,Channel_n,Tier-1 Distributor,454084,0.5106008490986673,-0.11677958908239501
+unconstrained demand incl. events,croston_sba,hb,1-3,221873,0.4901628919365648,-0.09950200349965241
+unconstrained demand incl. events,croston_sba,hb,4-6,223489,0.5016842475012425,-0.10208121589867798
+unconstrained demand incl. events,croston_sba,hb,7-12,450455,0.5109520324232221,-0.10700431661651984
+unconstrained demand incl. events,croston_sba,hb,13-19,529588,0.5181915466118847,-0.11677562573902098
+unconstrained demand incl. events,croston_sba,fold,2023-03,55670,0.5196523816692614,-0.14284548872882805
+unconstrained demand incl. events,croston_sba,fold,2023-04,55820,0.5195826086585495,-0.14234479260679975
+unconstrained demand incl. events,croston_sba,fold,2023-05,55976,0.5226736136848175,-0.1347495032749753
+unconstrained demand incl. events,croston_sba,fold,2023-06,56128,0.5216447803398871,-0.1327304469471797
+unconstrained demand incl. events,croston_sba,fold,2023-07,56283,0.5193584011888579,-0.12824955118451278
+unconstrained demand incl. events,croston_sba,fold,2023-08,56426,0.5139319323703615,-0.1355178873577438
+unconstrained demand incl. events,croston_sba,fold,2023-09,56563,0.5142628069869002,-0.13891712847278584
+unconstrained demand incl. events,croston_sba,fold,2023-10,56688,0.513692793891873,-0.142223416319372
+unconstrained demand incl. events,croston_sba,fold,2023-11,56806,0.5138669352096608,-0.14484352641460588
+unconstrained demand incl. events,croston_sba,fold,2023-12,56900,0.513787284225705,-0.16004454513212255
+unconstrained demand incl. events,croston_sba,fold,2024-01,56989,0.5142408268648901,-0.14832499383734438
+unconstrained demand incl. events,croston_sba,fold,2024-02,57074,0.5093275727408045,-0.14787260295972876
+unconstrained demand incl. events,croston_sba,fold,2024-03,57154,0.5080007138553362,-0.1419150897919406
+unconstrained demand incl. events,croston_sba,fold,2024-04,57232,0.5061356771400072,-0.13475537523909276
+unconstrained demand incl. events,croston_sba,fold,2024-05,57306,0.5084061428939868,-0.1226111234449476
+unconstrained demand incl. events,croston_sba,fold,2024-06,57376,0.5071816370868327,-0.11226255675767167
+unconstrained demand incl. events,croston_sba,fold,2024-07,57446,0.5043230856642613,-0.09899564761358924
+unconstrained demand incl. events,croston_sba,fold,2024-08,57510,0.4980470954124422,-0.09458445783026756
+unconstrained demand incl. events,croston_sba,fold,2024-09,57563,0.49675404625569114,-0.07846917044856389
+unconstrained demand incl. events,croston_sba,fold,2024-10,57627,0.4968605217991269,-0.0629900243869532
+unconstrained demand incl. events,croston_sba,fold,2024-11,57687,0.49832105738610405,-0.048551709430607756
+unconstrained demand incl. events,croston_sba,fold,2024-12,57735,0.4990055086262368,-0.04033357604143035
+unconstrained demand incl. events,croston_sba,fold,2025-01,57783,0.5027727136988014,-0.027875127148566187
+unconstrained demand incl. events,croston_sba,fold,2025-02,57817,0.5009411014655468,-0.026942204249792795
+unconstrained demand incl. events,croston_sba,fold,2025-03,57846,0.5015703684463084,-0.025136457740921544
+unconstrained demand incl. events,lgb_v1,overall,ALL,1425405,0.2977184720039972,-0.0370719998244355
+unconstrained demand incl. events,lgb_v1,Family_n,Brake & Safety Systems,199370,0.286208636680881,0.002891524868849519
+unconstrained demand incl. events,lgb_v1,Family_n,Chassis & Structural,206721,0.2993942397838266,-0.05522471238564497
+unconstrained demand incl. events,lgb_v1,Family_n,Electrical Assemblies,203401,0.3377288454953505,-0.025836833367623664
+unconstrained demand incl. events,lgb_v1,Family_n,Hydraulic Systems,216453,0.31420762292863635,-0.08626575503545636
+unconstrained demand incl. events,lgb_v1,Family_n,Powertrain Components,204739,0.2851265955071012,-0.0028555870912756872
+unconstrained demand incl. events,lgb_v1,Family_n,Precision Machined Parts,206487,0.2936714807011129,-0.045215693788106595
+unconstrained demand incl. events,lgb_v1,Family_n,Thermal Management,188234,0.28606156544038375,-0.05693626648264963
+unconstrained demand incl. events,lgb_v1,Region_n,Asia Pacific,237838,0.278690141265622,-0.030557516164063978
+unconstrained demand incl. events,lgb_v1,Region_n,Europe,238573,0.27330584763817733,-0.03879616825623619
+unconstrained demand incl. events,lgb_v1,Region_n,India,240643,0.3069583088453714,-0.0437050905490544
+unconstrained demand incl. events,lgb_v1,Region_n,Latin America,237169,0.325535409342862,-0.042906783015296115
+unconstrained demand incl. events,lgb_v1,Region_n,Middle East & Africa,240633,0.3837522398820714,-0.03651833546581776
+unconstrained demand incl. events,lgb_v1,Region_n,North America,230549,0.26621781173844306,-0.030571233566248576
+unconstrained demand incl. events,lgb_v1,Channel_n,Aftermarket,229956,0.2841472595922283,-0.07640160226543806
+unconstrained demand incl. events,lgb_v1,Channel_n,Direct OEM,528738,0.28905862671424737,-0.029145005396316776
+unconstrained demand incl. events,lgb_v1,Channel_n,Export,212627,0.33744836041424275,-0.0149790040227193
+unconstrained demand incl. events,lgb_v1,Channel_n,Tier-1 Distributor,454084,0.3013831503508958,-0.03621152931754099
+unconstrained demand incl. events,lgb_v1,hb,1-3,221873,0.2749065491258443,-0.03086358851325618
+unconstrained demand incl. events,lgb_v1,hb,4-6,223489,0.2842932415435971,-0.03751456071230571
+unconstrained demand incl. events,lgb_v1,hb,7-12,450455,0.29726380619888887,-0.042435238459401614
+unconstrained demand incl. events,lgb_v1,hb,13-19,529588,0.31336703294757473,-0.0349489088050764
+unconstrained demand incl. events,lgb_v1,fold,2023-03,55670,0.30982340549938475,-0.03572548182448712
+unconstrained demand incl. events,lgb_v1,fold,2023-04,55820,0.3082414646749417,-0.043510100238187605
+unconstrained demand incl. events,lgb_v1,fold,2023-05,55976,0.30976455918632584,-0.03679221222909861
+unconstrained demand incl. events,lgb_v1,fold,2023-06,56128,0.3088755644576228,-0.04439348309712407
+unconstrained demand incl. events,lgb_v1,fold,2023-07,56283,0.30729556746110215,-0.04966529521618551
+unconstrained demand incl. events,lgb_v1,fold,2023-08,56426,0.3070361040460344,-0.05498679946826381
+unconstrained demand incl. events,lgb_v1,fold,2023-09,56563,0.3016822237330246,-0.09598324896011952
+unconstrained demand incl. events,lgb_v1,fold,2023-10,56688,0.29885055672448435,-0.09646431894549012
+unconstrained demand incl. events,lgb_v1,fold,2023-11,56806,0.29598145546367916,-0.09943359535375723
+unconstrained demand incl. events,lgb_v1,fold,2023-12,56900,0.29384563186417595,-0.10335462306394652
+unconstrained demand incl. events,lgb_v1,fold,2024-01,56989,0.2928688645357162,-0.10197056292396503
+unconstrained demand incl. events,lgb_v1,fold,2024-02,57074,0.2915147345808768,-0.10093449266041714
+unconstrained demand incl. events,lgb_v1,fold,2024-03,57154,0.28914107854989074,-0.05889019717805458
+unconstrained demand incl. events,lgb_v1,fold,2024-04,57232,0.28833952227638204,-0.05321779249210176
+unconstrained demand incl. events,lgb_v1,fold,2024-05,57306,0.28910296315155826,-0.04302979242780611
+unconstrained demand incl. events,lgb_v1,fold,2024-06,57376,0.29079478203473885,-0.03560405861896082
+unconstrained demand incl. events,lgb_v1,fold,2024-07,57446,0.2905031023850664,-0.03254805037470802
+unconstrained demand incl. events,lgb_v1,fold,2024-08,57510,0.29182470804839566,-0.02882040764742872
+unconstrained demand incl. events,lgb_v1,fold,2024-09,57563,0.2902463322751171,-0.002907704923845162
+unconstrained demand incl. events,lgb_v1,fold,2024-10,57627,0.29436530477530337,0.010877464229555166
+unconstrained demand incl. events,lgb_v1,fold,2024-11,57687,0.2975958970770567,0.020735314359676342
+unconstrained demand incl. events,lgb_v1,fold,2024-12,57735,0.29964531028342223,0.025179998785701718
+unconstrained demand incl. events,lgb_v1,fold,2025-01,57783,0.3007458307429369,0.034546394910421545
+unconstrained demand incl. events,lgb_v1,fold,2025-02,57817,0.2991203375593102,0.041491327440339225
+unconstrained demand incl. events,lgb_v1,fold,2025-03,57846,0.297910675982126,0.06591807406112703
+unconstrained demand incl. events,lgb,overall,ALL,1425405,0.29652050243701644,-0.03807198258668753
+unconstrained demand incl. events,lgb,Family_n,Brake & Safety Systems,199370,0.2843675677345089,-0.0004498489869320343
+unconstrained demand incl. events,lgb,Family_n,Chassis & Structural,206721,0.298108356835975,-0.054438614543319844
+unconstrained demand incl. events,lgb,Family_n,Electrical Assemblies,203401,0.337232641650842,-0.02822504023942635
+unconstrained demand incl. events,lgb,Family_n,Hydraulic Systems,216453,0.3135222108076599,-0.0889983372377947
+unconstrained demand incl. events,lgb,Family_n,Powertrain Components,204739,0.2832418396951416,-0.0038239321907806343
+unconstrained demand incl. events,lgb,Family_n,Precision Machined Parts,206487,0.29243674037322337,-0.04489554012775438
+unconstrained demand incl. events,lgb,Family_n,Thermal Management,188234,0.28549829504944896,-0.056052033496744716
+unconstrained demand incl. events,lgb,Region_n,Asia Pacific,237838,0.2770042704057121,-0.032306117749236724
+unconstrained demand incl. events,lgb,Region_n,Europe,238573,0.2718242120613701,-0.04011186798641898
+unconstrained demand incl. events,lgb,Region_n,India,240643,0.30607127867999884,-0.044278157401916575
+unconstrained demand incl. events,lgb,Region_n,Latin America,237169,0.3248134319902929,-0.045587405196725134
+unconstrained demand incl. events,lgb,Region_n,Middle East & Africa,240633,0.3835305819637579,-0.033550480350832634
+unconstrained demand incl. events,lgb,Region_n,North America,230549,0.2645974945428141,-0.03142063633662022
+unconstrained demand incl. events,lgb,Channel_n,Aftermarket,229956,0.2832126862173632,-0.07490063287831138
+unconstrained demand incl. events,lgb,Channel_n,Direct OEM,528738,0.2877287701642877,-0.030339287302317237
+unconstrained demand incl. events,lgb,Channel_n,Export,212627,0.3372341044394848,-0.015057339764326398
+unconstrained demand incl. events,lgb,Channel_n,Tier-1 Distributor,454084,0.29988545894690233,-0.03847356880084427
+unconstrained demand incl. events,lgb,hb,1-3,221873,0.27383344997475734,-0.027912308874106607
+unconstrained demand incl. events,lgb,hb,4-6,223489,0.28404704296462835,-0.03436270187695241
+unconstrained demand incl. events,lgb,hb,7-12,450455,0.2963663127602985,-0.04372435481977444
+unconstrained demand incl. events,lgb,hb,13-19,529588,0.311460129811958,-0.03911792596891453
+unconstrained demand incl. events,lgb,fold,2023-03,55670,0.30781808865253946,-0.03645188271885784
+unconstrained demand incl. events,lgb,fold,2023-04,55820,0.306705326968502,-0.043885739939751534
+unconstrained demand incl. events,lgb,fold,2023-05,55976,0.3084534018178676,-0.037022774362195254
+unconstrained demand incl. events,lgb,fold,2023-06,56128,0.3076841800471295,-0.0448520119818832
+unconstrained demand incl. events,lgb,fold,2023-07,56283,0.3058058951508923,-0.04967719568284315
+unconstrained demand incl. events,lgb,fold,2023-08,56426,0.3054007129661073,-0.05695149537977924
+unconstrained demand incl. events,lgb,fold,2023-09,56563,0.30100981766735946,-0.09453550298708743
+unconstrained demand incl. events,lgb,fold,2023-10,56688,0.2982482636866108,-0.09533412608011231
+unconstrained demand incl. events,lgb,fold,2023-11,56806,0.2953999492407254,-0.09815121444635895
+unconstrained demand incl. events,lgb,fold,2023-12,56900,0.29373653116316784,-0.10241445156779323
+unconstrained demand incl. events,lgb,fold,2024-01,56989,0.29273460636259596,-0.10168045000262145
+unconstrained demand incl. events,lgb,fold,2024-02,57074,0.29154856497005655,-0.1006851884906918
+unconstrained demand incl. events,lgb,fold,2024-03,57154,0.2877502254043929,-0.059833096669691846
+unconstrained demand incl. events,lgb,fold,2024-04,57232,0.2865466581194424,-0.05437241006471061
+unconstrained demand incl. events,lgb,fold,2024-05,57306,0.28705478710378374,-0.04516317141180201
+unconstrained demand incl. events,lgb,fold,2024-06,57376,0.2886842897564317,-0.038460070106349775
+unconstrained demand incl. events,lgb,fold,2024-07,57446,0.28808523996344365,-0.03620671400597624
+unconstrained demand incl. events,lgb,fold,2024-08,57510,0.2896251874606483,-0.032027647994138486
+unconstrained demand incl. events,lgb,fold,2024-09,57563,0.28905145606161237,-0.004493199574726267
+unconstrained demand incl. events,lgb,fold,2024-10,57627,0.2930069439156058,0.009158715599892382
+unconstrained demand incl. events,lgb,fold,2024-11,57687,0.29673669834147426,0.01872262391918155
+unconstrained demand incl. events,lgb,fold,2024-12,57735,0.29840248341516473,0.022038168025555492
+unconstrained demand incl. events,lgb,fold,2025-01,57783,0.2998648550613337,0.0313127111880069
+unconstrained demand incl. events,lgb,fold,2025-02,57817,0.29799819499896535,0.03784378275818219
+unconstrained demand incl. events,lgb,fold,2025-03,57846,0.297719170046739,0.06852642274757201
