@@ -56,17 +56,24 @@ def run():
     F["P50_PMIm3"] = F.P50 * F.ratio.fillna(1.0)
     F = F.drop(columns=["series", "target_idx", "ratio"])
     # planner exceptions
-    h12 = hist[hist.Date >= "2025-11"].groupby(["SKU_ID", "Region"]).Demand.sum().rename("Hist12")
+    # compare with the 24-month event-neutral average (removes one-off orders, stockouts and order-cycle phase artefacts)
+    r24 = hist[hist.Date >= "2024-11"]
+    h12 = (r24.groupby(["SKU_ID", "Region"]).Demand_Model.mean() * 12).rename("Hist12")
+    zs = r24.groupby(["SKU_ID", "Region"]).Units.apply(lambda x: (x.fillna(1) == 0).mean()).rename("Zero_Share")
     f12 = F[F.Date <= "2027-10"].groupby(["SKU_ID", "Region", "Family", "Customer"]).agg(Fc12=("P50", "sum"), P90=("P90", "sum"),
                                                                                        P10=("P10", "sum"), Method=("Method", "first")).reset_index()
-    ex = f12.merge(h12, on=["SKU_ID", "Region"], how="left")
+    ex = f12.merge(h12, on=["SKU_ID", "Region"], how="left").merge(zs, on=["SKU_ID", "Region"], how="left")
     ex["Change_pct"] = np.where(ex.Hist12 > 50, (ex.Fc12 / ex.Hist12 - 1) * 100, np.nan)
     ex["Range_Width"] = (ex.P90 - ex.P10) / ex.Fc12.clip(lower=1)
+    UP = "Forecast >35% ABOVE the 24-month average (backtest: such increases usually materialise)"
+    DOWN = "Forecast >35% BELOW the 24-month average (backtest: declines this large were overstated - review before acting)"
     ex["Reason"] = np.select(
         [ex.Method.str.startswith("launch"), ex.Method.eq("rule_post_EOL"), ex.Method.eq("rule_lost_account"),
-         ex.Change_pct.abs() > 35, ex.Range_Width > 1.5],
+         ex.Change_pct > 35, ex.Change_pct < -35, ex.Range_Width > 1.5],
         ["New launch - no history, ramp from predecessor", "Past EOL - forecast zero", "Lost account - forecast zero",
-         "Forecast differs >35% from last 12 months", "Very wide uncertainty range"], "")
+         UP, DOWN, "Very wide uncertainty range"], "")
+    cyc = ex.Reason.isin([UP, DOWN]) & (ex.Zero_Share > 0.3)
+    ex.loc[cyc, "Reason"] += " [ordering-cycle series: check order timing]"
     ex = ex[ex.Reason != ""].sort_values("Fc12", ascending=False)
     ex.to_parquet(D / "exceptions.parquet", index=False)
     F.to_parquet(D / "forecast.parquet", index=False)
@@ -79,6 +86,19 @@ def run():
                        "Channel": st.Channel.values[P.series], "Actual": P.y_eval.values, "Forecast": P.lgb.values,
                        "SeasonalNaive": P.snaive.values})
     bt.to_parquet(D / "backtest.parquet", index=False)
+    # do large predicted changes actually happen? (series level, first 12 months of each backtest origin)
+    Q = pd.read_parquet(C.FCST / "backtest_predictions.parquet")
+    Q = Q[Q.h <= 12]
+    g = Q.groupby(["series", "fold"]).agg(y=("y_eval", "sum"), lgb=("lgb", "sum"), sl=("seasonal_level", "sum"), n=("h", "size")).reset_index()
+    g = g[(g.n >= 12) & (g.sl > 50)]
+    g["dev"], g["real"] = g.lgb / g.sl - 1, g.y / g.sl - 1
+    wp = lambda x, c: float((x.y - x[c]).abs().sum() / x.y.sum())
+    val = {}
+    for k, m_ in (("up", g.dev > .35), ("down", g.dev < -.35)):
+        x = g[m_]
+        val[k] = dict(n=int(len(x)), predicted_median_pct=float(x.dev.median() * 100), realised_median_pct=float(x.real.median() * 100),
+                      corr=float(x.dev.corr(x.real)), wape_model=wp(x, "lgb"), wape_trailing_level=wp(x, "sl"))
+    (D / "exception_validation.json").write_text(json.dumps(val, indent=2))
     # lifecycle
     m = pd.read_parquet(C.CLEAN / "sku_master.parquet")
     m.to_parquet(D / "sku_master.parquet", index=False)

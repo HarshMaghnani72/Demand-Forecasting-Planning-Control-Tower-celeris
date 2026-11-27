@@ -71,17 +71,17 @@ def timeline(metric="Units", demand=False, title=""):
     if len(fm):
         fm = fm.merge(f.groupby("Date").P50_Rev.sum().rename("Rev").reset_index(), on="Date")
     fig = go.Figure()
-    fig.add_scatter(x=hm.index, y=hm.values, name="History" + (" (unconstrained)" if demand else " (shipped)"), line=dict(color="#1f77b4"))
+    fig.add_scatter(x=hm.index, y=hm.values, mode="lines", name="History" + (" (unconstrained)" if demand else " (shipped)"), line=dict(color="#1f77b4"))
     if len(fm):
         lo, hi = fm.P10.values, fm.P90.values
         lvl = "joint hierarchy model"
         if metric == "Units":
-            fig.add_scatter(x=fm.Date, y=hi, line=dict(width=0), showlegend=False, hoverinfo="skip")
-            fig.add_scatter(x=fm.Date, y=lo, fill="tonexty", fillcolor="rgba(255,127,14,.2)", line=dict(width=0), name=f"P10-P90 ({lvl})")
+            fig.add_scatter(x=fm.Date, y=hi, mode="lines", line=dict(width=0), showlegend=False, hoverinfo="skip")
+            fig.add_scatter(x=fm.Date, y=lo, mode="lines", fill="tonexty", fillcolor="rgba(255,127,14,.2)", line=dict(width=0), name=f"P10-P90 ({lvl})")
             y = fm.P50
         else:
             y = fm.Rev
-        fig.add_scatter(x=fm.Date, y=y, name="Forecast P50", line=dict(color="#ff7f0e", dash="dash"))
+        fig.add_scatter(x=fm.Date, y=y, mode="lines", name="Forecast P50", line=dict(color="#ff7f0e", dash="dash"))
         fig.add_vrect(x0="2026-10", x1=fm.Date.max(), fillcolor="orange", opacity=.07, line_width=0,
                       annotation_text="FORECAST", annotation_position="top left")
     fig.update_layout(title=title, height=380, margin=dict(t=40, b=10), legend=dict(orientation="h"))
@@ -103,15 +103,17 @@ def insights():
         out.append(f"**Demand outlook:** next 12 months forecast at **{n12:,.0f} units**, {(n12 / l12 - 1) * 100:+.1f}% vs the last 12 months of unconstrained demand.")
     fam_chg = (f[f.Date <= "2027-10"].groupby("Family").P50.sum() / h[h.Date >= "2025-11"].groupby("Family").Demand.sum() - 1).dropna() * 100
     if len(fam_chg) > 1:
-        out.append(f"**Biggest mover:** {fam_chg.idxmax()} ({fam_chg.max():+.1f}%) up, {fam_chg.idxmin()} ({fam_chg.min():+.1f}%) down.")
+        lo_word = "weakest" if fam_chg.min() >= 0 else "largest decline"
+        out.append(f"**Family outlook (next 12m vs last 12m):** strongest {fam_chg.idxmax()} ({fam_chg.max():+.1f}%); {lo_word} {fam_chg.idxmin()} ({fam_chg.min():+.1f}%).")
     rv = f.P50_Rev.sum()
     out.append(f"**Revenue:** about **${rv / 1e6:,.0f}M** over the 19-month forecast at planned list prices.")
     gap = h.Stockout_Gap.sum()
     out.append(f"**Supply lens:** {gap:,.0f} units of historical demand were not shipped as requested (stockouts, back-orders and missing-data corrections). The forecast is unconstrained demand, so plan capacity for it.")
     ex = flt(X["ex"])
     if len(ex):
-        c = ex.Reason.value_counts()
-        out.append("**Planner attention:** " + "; ".join(f"{v} x {k.lower()}" for k, v in c.head(3).items()) + " (see *Planner exceptions*).")
+        short = ex.Reason.str.replace(r" \[.*\]$", "", regex=True).str.replace(r" \(backtest.*$", "", regex=True)
+        c = short.value_counts()
+        out.append("**Planner attention:** " + "; ".join(f"{v} x {k[0].lower() + k[1:]}" for k, v in c.head(4).items()) + " (see *Planner exceptions*).")
     wk = X["bm"]
     wk = wk[(wk.dim == "overall") & (wk.target == "event-neutral demand")].set_index("model").wape
     out.append(f"**Reliability:** backtest SKU-region WAPE {wk['lgb']:.3f} vs {wk['snaive']:.3f} for seasonal naive; "
@@ -236,6 +238,15 @@ with tabs[4]:
     B = flt(X["bt"])
     fold = st.selectbox("Backtest origin", sorted(B.fold.unique()), index=len(B.fold.unique()) - 1)
     bb = B[B.fold == fold].groupby("Date")[["Actual", "Forecast", "SeasonalNaive"]].sum().reset_index()
+    _g = B.groupby("fold")[["Actual", "Forecast", "SeasonalNaive"]].sum()
+    _bias = (_g.Forecast / _g.Actual - 1) * 100
+    _bn = (_g.SeasonalNaive / _g.Actual - 1) * 100
+    _tw = (1 - (bb.Forecast - bb.Actual).abs().sum() / bb.Actual.sum()) * 100
+    k1, k2, k3 = st.columns(3)
+    k1.metric("Monthly-total accuracy (this origin)", f"{_tw:.1f}%", help="100% minus WAPE of the monthly total across the selected filter")
+    k2.metric("Total bias, this origin", f"{_bias[fold]:+.1f}%", f"seasonal naive {_bn[fold]:+.1f}%", delta_color="off")
+    k3.metric("Bias range across retrain origins", f"{_bias.min():+.1f}% to {_bias.max():+.1f}%",
+              help="The model follows seasonality well but its level lags turning points in the market, so total bias changes sign over time.")
     fig = go.Figure()
     fig.add_scatter(x=bb.Date, y=bb.Actual, name="Actual demand")
     fig.add_scatter(x=bb.Date, y=bb.Forecast, name="Model (made at origin)", line=dict(dash="dash"))
@@ -256,7 +267,8 @@ with tabs[4]:
     bh = X["bh"]
     st.subheader("Accuracy by hierarchy level (aggregation reduces error)")
     st.dataframe(bh[bh.model.isin(["snaive", "seasonal_level", "croston_sba", "lgb"])].pivot(index="model", columns="level", values="wape").round(3))
-    st.caption("Evaluation target = event-neutral unconstrained demand; pooled over 4 rolling origins, 19-month horizon.")
+    st.caption("Evaluation target = event-neutral unconstrained demand; pooled over 25 monthly origins (model retrained every 6 months), 19-month horizon. "
+               "Level bias moves with the market cycle (under-forecast in the 2023-24 upswing, over-forecast in the 2025-26 softening); seasonal naive shows the same pattern.")
 
 # ------------------------------------------------------------------ optional views
 with tabs[5]:
@@ -330,6 +342,11 @@ with tabs[9]:
 with tabs[10]:
     st.header("Planner exception list")
     ex = flt(X["ex"])
+    EV = json.loads((D / "exception_validation.json").read_text())
+    st.info(f"**How reliable are these flags?** Tested on the backtest (series level, 12 months ahead). When the model predicted an increase >35%, it predicted "
+            f"{EV['up']['predicted_median_pct']:+.0f}% and {EV['up']['realised_median_pct']:+.0f}% happened (n={EV['up']['n']:,}; correlation {EV['up']['corr']:.2f}; WAPE {EV['up']['wape_model']:.2f} "
+            f"vs {EV['up']['wape_trailing_level']:.2f} for the trailing level) - act on these. When it predicted a decline >35% it predicted {EV['down']['predicted_median_pct']:+.0f}% but only "
+            f"{EV['down']['realised_median_pct']:+.0f}% happened (n={EV['down']['n']:,}) - treat declines as 'review', not 'cut'. Shrinking such declines toward history was tested and did not help consistently, so the forecast was left unchanged.")
     st.dataframe(ex[["SKU_ID", "Region", "Family", "Customer", "Reason", "Hist12", "Fc12", "Change_pct", "Range_Width"]].round(1), hide_index=True,
                  width="stretch")
 

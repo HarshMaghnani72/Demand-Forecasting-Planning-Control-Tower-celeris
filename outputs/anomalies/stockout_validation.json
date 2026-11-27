@@ -1,15 +1,15 @@
 {
   "n": 4960,
-  "baseline_vs_requested_wape": 0.33721104309766764,
-  "baseline_vs_requested_bias": -0.11444991223061564,
+  "baseline_vs_requested_wape": 0.33721104309766775,
+  "baseline_vs_requested_bias": -0.11444991223061589,
   "shipped_fill_rate": 0.5879125782448507,
   "estimator_cv_n": 3656,
-  "estimator_cv_wape": 0.11687819003032648,
-  "estimator_cv_bias": -0.009894191871770649,
-  "baseline_only_wape": 0.3505588919369431,
-  "baseline_only_bias": -0.15659916519037617,
+  "estimator_cv_wape": 0.11681400042533219,
+  "estimator_cv_bias": -0.010029539210575741,
+  "baseline_only_wape": 0.3505588919369433,
+  "baseline_only_bias": -0.15659916519037653,
   "shipped_as_demand_wape": 0.3439017933547986,
   "unlisted_rows_estimated": 1925,
-  "unlisted_median_ratio": 0.6197857508868805,
-  "listed_median_ratio": 0.6896887125325313
+  "unlisted_median_ratio": 0.6197857508868785,
+  "listed_median_ratio": 0.6896887125325324
 }

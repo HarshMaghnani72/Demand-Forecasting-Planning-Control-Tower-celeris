@@ -1,0 +1,18 @@
+{
+  "up": {
+    "n": 6378,
+    "predicted_median_pct": 55.79921892398379,
+    "realised_median_pct": 52.94893264770508,
+    "corr": 0.7337298592461371,
+    "wape_model": 0.21708840071809551,
+    "wape_trailing_level": 0.3660760223865509
+  },
+  "down": {
+    "n": 182,
+    "predicted_median_pct": -39.312669282014596,
+    "realised_median_pct": -19.430749893188477,
+    "corr": -0.3081732210616219,
+    "wape_model": 0.3701269588730043,
+    "wape_trailing_level": 0.25936904549598694
+  }
+}
